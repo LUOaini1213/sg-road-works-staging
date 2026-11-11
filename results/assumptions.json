@@ -1,0 +1,92 @@
+{
+  "bus_dwell_s": 20,
+  "calibration_seeds": 10,
+  "lane_width_m": 3.5,
+  "measure_min": 30.0,
+  "night_fraction": 0.3,
+  "night_fraction_sweep": [
+    0.2,
+    0.3,
+    0.45,
+    0.6,
+    0.8
+  ],
+  "q_nb": 1314.2008415119217,
+  "q_sb": 2820.742536750038,
+  "q_wb": 788.5205049071529,
+  "resurfacing_rate": 450,
+  "rules": {
+    "advance_signs_per_approach": 3,
+    "coming_your_way_days": 7,
+    "cone_min_height_mm": 700,
+    "cone_spacing_m": {
+      "activity": 6,
+      "taper": 3
+    },
+    "cycles_trigger": 3,
+    "end_taper_m": {
+      "50": 20,
+      "60": 40,
+      "70": 60
+    },
+    "end_taper_min_m": 30,
+    "lateral_buffer_m": {
+      "60": {
+        "absolute": 0.3,
+        "desirable": 0.5
+      },
+      "70": {
+        "absolute": 0.6,
+        "desirable": 0.9
+      }
+    },
+    "longitudinal_buffer_m": {
+      "40": 10,
+      "50": 10,
+      "60": 20,
+      "70": 30,
+      "80": 60
+    },
+    "merging_taper_m": {
+      "40": 20,
+      "50": 40,
+      "60": 80,
+      "70": 120,
+      "80": 150,
+      "90": 200
+    },
+    "peak_hours": [
+      "06:00-09:30",
+      "17:00-20:00"
+    ],
+    "sign_distance_m": {
+      "50": [
+        240,
+        180,
+        120
+      ],
+      "60": [
+        320,
+        240,
+        160
+      ],
+      "70": [
+        400,
+        300,
+        200
+      ]
+    },
+    "sign_min_size_mm": 900,
+    "tailback_trigger_m": 200
+  },
+  "sb_grid_max": 3500,
+  "sb_plateau_kmh": 29.793653881379385,
+  "seeds": 20,
+  "sim_nb": 48.82178977843124,
+  "sim_sb": 30.11677142394017,
+  "speed_limit_kmh": 60,
+  "sweep_seeds": 10,
+  "target_nb": 48.743052035088326,
+  "target_sb": 30.174267158414448,
+  "warmup_s": 300
+}

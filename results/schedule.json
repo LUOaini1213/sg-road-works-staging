@@ -1,0 +1,175 @@
+{
+  "activities": {
+    "A": {
+      "critical": true,
+      "desc": "Desk study and traffic control plan design",
+      "dur": 10,
+      "ef": 10,
+      "es": 0,
+      "float": 0,
+      "lf": 10,
+      "ls": 0,
+      "pred": []
+    },
+    "B": {
+      "critical": true,
+      "desc": "In-principle pre-consultation submission and review (WPS cl. 3.1.2)",
+      "dur": 20,
+      "ef": 30,
+      "es": 10,
+      "float": 0,
+      "lf": 30,
+      "ls": 10,
+      "pred": [
+        "A"
+      ]
+    },
+    "C": {
+      "critical": false,
+      "desc": "Waiver request for occupation affecting two directions (WPS cl. 6.9.5)",
+      "dur": 15,
+      "ef": 25,
+      "es": 10,
+      "float": 22,
+      "lf": 47,
+      "ls": 32,
+      "pred": [
+        "A"
+      ]
+    },
+    "D": {
+      "critical": true,
+      "desc": "Detector-loop notification lead time (WPS cl. 8.6.2: 6 weeks)",
+      "dur": 30,
+      "ef": 40,
+      "es": 10,
+      "float": 0,
+      "lf": 40,
+      "ls": 10,
+      "pred": [
+        "A"
+      ]
+    },
+    "E": {
+      "critical": true,
+      "desc": "NEA permission and stakeholder notification (WPS cl. 6.10.2, 8.1.6)",
+      "dur": 5,
+      "ef": 35,
+      "es": 30,
+      "float": 0,
+      "lf": 35,
+      "ls": 30,
+      "pred": [
+        "B"
+      ]
+    },
+    "F": {
+      "critical": true,
+      "desc": "'Coming your way' signs up before works (TTC App. II: 7 days)",
+      "dur": 5,
+      "ef": 40,
+      "es": 35,
+      "float": 0,
+      "lf": 40,
+      "ls": 35,
+      "pred": [
+        "E"
+      ]
+    },
+    "G": {
+      "critical": false,
+      "desc": "Mobilisation and device procurement",
+      "dur": 3,
+      "ef": 33,
+      "es": 30,
+      "float": 7,
+      "lf": 40,
+      "ls": 37,
+      "pred": [
+        "B"
+      ]
+    },
+    "P1": {
+      "critical": true,
+      "desc": "P1 works",
+      "dur": 5,
+      "ef": 45,
+      "es": 40,
+      "float": 0,
+      "lf": 45,
+      "ls": 40,
+      "pred": [
+        "F",
+        "G",
+        "D"
+      ]
+    },
+    "P2": {
+      "critical": true,
+      "desc": "P2 works",
+      "dur": 2,
+      "ef": 47,
+      "es": 45,
+      "float": 0,
+      "lf": 47,
+      "ls": 45,
+      "pred": [
+        "P1"
+      ]
+    },
+    "P3": {
+      "critical": true,
+      "desc": "P3 works",
+      "dur": 3,
+      "ef": 50,
+      "es": 47,
+      "float": 0,
+      "lf": 50,
+      "ls": 47,
+      "pred": [
+        "P2",
+        "C"
+      ]
+    },
+    "P4": {
+      "critical": true,
+      "desc": "P4 works",
+      "dur": 3,
+      "ef": 53,
+      "es": 50,
+      "float": 0,
+      "lf": 53,
+      "ls": 50,
+      "pred": [
+        "P3",
+        "C"
+      ]
+    },
+    "P5": {
+      "critical": true,
+      "desc": "P5 markings, loop reinstatement and testing, close-out",
+      "dur": 6,
+      "ef": 59,
+      "es": 53,
+      "float": 0,
+      "lf": 59,
+      "ls": 53,
+      "pred": [
+        "P4"
+      ]
+    }
+  },
+  "critical_path": [
+    "A",
+    "D",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "critical_path_str": "A > D > P1 > P2 > P3 > P4 > P5",
+  "length_shifts": 59,
+  "site_shifts": 19,
+  "zero_float_str": "A, B, D, E, F, P1, P2, P3, P4, P5"
+}

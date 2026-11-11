@@ -1,0 +1,200 @@
+{
+  "mutants": 28,
+  "killed": 24,
+  "survivors": [
+    {
+      "file": "ttm.py",
+      "from": "if int(speed) not in t:",
+      "to": "if False:",
+      "killed": false
+    },
+    {
+      "file": "cpm.py",
+      "from": "\"critical\": ls[a] - es[a] == 0",
+      "to": "\"critical\": ls[a] - es[a] <= 1",
+      "killed": false
+    },
+    {
+      "file": "stats.py",
+      "from": "if set(b) != set(o):",
+      "to": "if not set(b) & set(o):",
+      "killed": false
+    },
+    {
+      "file": "metrics.py",
+      "from": "while total and queues[j] >= lengths[j] - tol",
+      "to": "while total and queues[j] > 0",
+      "killed": false
+    }
+  ],
+  "all": [
+    {
+      "file": "ttm.py",
+      "from": "if int(speed) not in t:",
+      "to": "if False:",
+      "killed": false
+    },
+    {
+      "file": "ttm.py",
+      "from": "floor(length_m / spacing_m + 1e-9)) + 1",
+      "to": "floor(length_m / spacing_m + 1e-9))",
+      "killed": true
+    },
+    {
+      "file": "ttm.py",
+      "from": "rules[\"end_taper_min_m\"][\"value\"],",
+      "to": "0,",
+      "killed": true
+    },
+    {
+      "file": "ttm.py",
+      "from": "10 * lane_width_m)",
+      "to": "1 * lane_width_m)",
+      "killed": true
+    },
+    {
+      "file": "ttm.py",
+      "from": "end_of_work = taper + lb + work",
+      "to": "end_of_work = taper + work",
+      "killed": true
+    },
+    {
+      "file": "ttm.py",
+      "from": "\"sign_chainage_m\": [-s for s in signs]",
+      "to": "\"sign_chainage_m\": [-s for s in reversed(signs)]",
+      "killed": true
+    },
+    {
+      "file": "ttm.py",
+      "from": "sorted(signs, reverse=True) != list(signs)",
+      "to": "False",
+      "killed": true
+    },
+    {
+      "file": "cpm.py",
+      "from": "ef[p] + acts[a].get(\"lag\", 0)",
+      "to": "ef[p]",
+      "killed": true
+    },
+    {
+      "file": "cpm.py",
+      "from": "default=length)",
+      "to": "default=length + 1)",
+      "killed": true
+    },
+    {
+      "file": "cpm.py",
+      "from": "\"critical\": ls[a] - es[a] == 0",
+      "to": "\"critical\": ls[a] - es[a] <= 1",
+      "killed": false
+    },
+    {
+      "file": "cpm.py",
+      "from": "raise ValueError(f\"cycle at {a}\")",
+      "to": "return",
+      "killed": true
+    },
+    {
+      "file": "cpm.py",
+      "from": "max(ef.values())",
+      "to": "sum(acts[a][\"dur\"] for a in acts)",
+      "killed": true
+    },
+    {
+      "file": "stats.py",
+      "from": "return [o[s] - b[s] for s in sorted(b)]",
+      "to": "return [o[s] - b[s] for s in sorted(o)][::-1]",
+      "killed": true
+    },
+    {
+      "file": "stats.py",
+      "from": "if set(b) != set(o):",
+      "to": "if not set(b) & set(o):",
+      "killed": false
+    },
+    {
+      "file": "stats.py",
+      "from": "/ (n - 1))",
+      "to": "/ n)",
+      "killed": true
+    },
+    {
+      "file": "stats.py",
+      "from": "return T975[df - 1]",
+      "to": "return T975[df]",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "while total and queues[j] >= lengths[j] - tol",
+      "to": "while total and queues[j] > 0",
+      "killed": false
+    },
+    {
+      "file": "metrics.py",
+      "from": "return n_waiting * space_m / lanes",
+      "to": "return n_waiting * space_m",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "if t0 <= t[\"intended\"] < t1 and t[\"vtype\"] != \"bus\"",
+      "to": "if t[\"vtype\"] != \"bus\"",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "t[\"time_loss\"] + t[\"depart_delay\"] for t in cars",
+      "to": "t[\"time_loss\"] for t in cars",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "sum(s * w for s, w in pairs) / sum(w for _, w in pairs)",
+      "to": "sum(s for s, w in pairs) / len(pairs)",
+      "killed": true
+    },
+    {
+      "file": "network.py",
+      "from": "idx = n - 1 if ph[\"side\"] == \"offside\" else 0",
+      "to": "idx = 0",
+      "killed": true
+    },
+    {
+      "file": "network.py",
+      "from": "remaining = ph[\"work_area_m\"] + lb",
+      "to": "remaining = ph[\"work_area_m\"]",
+      "killed": true
+    },
+    {
+      "file": "network.py",
+      "from": "start, end = taper, taper + lb + ph[\"work_area_m\"]",
+      "to": "start, end = 0, taper + lb + ph[\"work_area_m\"]",
+      "killed": true
+    },
+    {
+      "file": "network.py",
+      "from": "over.setdefault(e, {})[0] = \"bus\"",
+      "to": "over.setdefault(e, {})[1] = \"bus\"",
+      "killed": true
+    },
+    {
+      "file": "readme.py",
+      "from": "return f\"{100 * value:.0f}%\"",
+      "to": "return f\"{value:.0f}%\"",
+      "killed": true
+    },
+    {
+      "file": "sim.py",
+      "from": "rng = np.random.default_rng(seed)",
+      "to": "rng = np.random.default_rng()",
+      "killed": true
+    },
+    {
+      "file": "sim.py",
+      "from": "abs_pos = lay[\"closed_to_m\"] + lay[\"end_taper_m\"] + 15.0",
+      "to": "abs_pos = abs_pos",
+      "killed": true
+    }
+  ]
+}

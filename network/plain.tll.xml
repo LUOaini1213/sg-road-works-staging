@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<tlLogics version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tllogic_file.xsd">
+    <tlLogic id="cluster_206089580_206250869_206256147_206256176_#4more" type="actuated" programID="0" offset="0">
+        <phase duration="35" state="rrGGGGGGgg" minDur="7" maxDur="50"/>
+        <phase duration="5"  state="rryyyGGGgg"/>
+        <phase duration="6"  state="rrrrrGGGGG" minDur="7" maxDur="50"/>
+        <phase duration="5"  state="rrrrryyyyy"/>
+        <phase duration="34" state="GGrrrrrrrr" minDur="8" maxDur="50"/>
+        <phase duration="5"  state="yyrrrrrrrr"/>
+    </tlLogic>
+
+    <connection from="19780542" to="536925862#1" fromLane="0" toLane="0" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="2"/>
+    <connection from="19780542" to="536925862#1" fromLane="1" toLane="1" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="3"/>
+    <connection from="19780542" to="536925862#1" fromLane="2" toLane="2" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="4"/>
+    <connection from="482041667#0" to="37437075" fromLane="0" toLane="0" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="5"/>
+    <connection from="482041667#0" to="37437075" fromLane="1" toLane="1" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="6"/>
+    <connection from="482041667#0" to="37437075" fromLane="2" toLane="2" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="7"/>
+    <connection from="482041667#0" to="482046506#1" fromLane="3" toLane="1" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="8"/>
+    <connection from="482041667#0" to="482046506#1" fromLane="4" toLane="2" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="9"/>
+    <connection from="75122490#0" to="37437075" fromLane="0" toLane="1" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="0"/>
+    <connection from="75122490#0" to="37437075" fromLane="1" toLane="2" tl="cluster_206089580_206250869_206256147_206256176_#4more" linkIndex="1"/>
+</tlLogics>

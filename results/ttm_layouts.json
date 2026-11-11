@@ -1,0 +1,77 @@
+{
+  "phases": {
+    "P1": {
+      "advance_signs": 3,
+      "closed_from_m": 80,
+      "closed_to_m": 130,
+      "cones": 50,
+      "end_taper_m": 40,
+      "lateral_buffer_absolute_m": 0.3,
+      "lateral_buffer_desirable_m": 0.5,
+      "longitudinal_buffer_m": 20,
+      "sign_chainage_m": [
+        -320,
+        -240,
+        -160
+      ],
+      "taper_m": 80,
+      "work_area_m": 30,
+      "zone_length_m": 490
+    },
+    "P2": {
+      "advance_signs": 3,
+      "closed_from_m": 80,
+      "closed_to_m": 135,
+      "cones": 51,
+      "end_taper_m": 40,
+      "lateral_buffer_absolute_m": 0.3,
+      "lateral_buffer_desirable_m": 0.5,
+      "longitudinal_buffer_m": 20,
+      "sign_chainage_m": [
+        -320,
+        -240,
+        -160
+      ],
+      "taper_m": 80,
+      "work_area_m": 35,
+      "zone_length_m": 495
+    },
+    "P3": {
+      "advance_signs": 6,
+      "closed_from_m": 80,
+      "closed_to_m": 200,
+      "cones": 62,
+      "end_taper_m": 40,
+      "lateral_buffer_absolute_m": 0.3,
+      "lateral_buffer_desirable_m": 0.5,
+      "longitudinal_buffer_m": 20,
+      "sign_chainage_m": [
+        -320,
+        -240,
+        -160
+      ],
+      "taper_m": 80,
+      "work_area_m": 100,
+      "zone_length_m": 560
+    },
+    "P4": {
+      "advance_signs": 6,
+      "closed_from_m": 80,
+      "closed_to_m": 200,
+      "cones": 62,
+      "end_taper_m": 40,
+      "lateral_buffer_absolute_m": 0.3,
+      "lateral_buffer_desirable_m": 0.5,
+      "longitudinal_buffer_m": 20,
+      "sign_chainage_m": [
+        -320,
+        -240,
+        -160
+      ],
+      "taper_m": 80,
+      "work_area_m": 100,
+      "zone_length_m": 560
+    }
+  },
+  "speed_kmh": 60
+}

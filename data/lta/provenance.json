@@ -1,0 +1,8 @@
+{
+  "repo": "LUOaini1213/sg-bus-network-monitor",
+  "commit": "afe1a35fc3b56e6cc36a5c9f71f5e9846de87b0c",
+  "files": {
+    "outputs/priority_screen.csv": "d2e283e3a969a44ca7a2b647a870945046bb06922c58e7f7d4186aa43fb5e6a3",
+    "outputs/corridor_links.csv": "503e8d4fa164828f68508dd4fb6f713096814da5a275a7172a3b73d63b3b1220"
+  }
+}

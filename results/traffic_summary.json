@@ -1,0 +1,399 @@
+{
+  "am": {
+    "P1": {
+      "acceptable": false,
+      "bus_travel_time_s": {
+        "hi": 4.17518448731065,
+        "lo": 0.22361551268934865,
+        "mean": 2.1993999999999994,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 581.2933900801323,
+        "lo": 548.6450099198677,
+        "mean": 564.9692,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 800.4290067052885,
+        "lo": 746.4764932947113,
+        "mean": 773.4527499999999,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 1402.7918670689626,
+        "lo": 1333.525132931037,
+        "mean": 1368.1584999999998,
+        "n": 20
+      },
+      "max_tailback_m_mean": 2016.6230000000007,
+      "not_inserted": 0.0,
+      "share_over_trigger": 1.0,
+      "teleports": 0.0
+    },
+    "P2": {
+      "acceptable": false,
+      "bus_travel_time_s": {
+        "hi": 38.46480762349307,
+        "lo": 25.132692376506913,
+        "mean": 31.798749999999995,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 115.85842514112359,
+        "lo": 98.94217485887644,
+        "mean": 107.40030000000002,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 158.78720150288325,
+        "lo": 135.18289849711687,
+        "mean": 146.98505000000006,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 377.8940464167096,
+        "lo": 256.4349535832902,
+        "mean": 317.1644999999999,
+        "n": 20
+      },
+      "max_tailback_m_mean": 965.6290000000001,
+      "not_inserted": 0.0,
+      "share_over_trigger": 1.0,
+      "teleports": 0.0
+    },
+    "P3": {
+      "acceptable": false,
+      "bus_travel_time_s": {
+        "hi": 0.9064913597314507,
+        "lo": -1.8215913597314488,
+        "mean": -0.4575499999999991,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 4.952611579232349,
+        "lo": -6.192111579232351,
+        "mean": -0.6197500000000009,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 6.834710536861712,
+        "lo": -8.522110536861712,
+        "mean": -0.8436999999999998,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 14.858475651549144,
+        "lo": -42.37347565154917,
+        "mean": -13.757500000000013,
+        "n": 20
+      },
+      "max_tailback_m_mean": 634.707,
+      "not_inserted": 0.0,
+      "share_over_trigger": 1.0,
+      "teleports": 0.0
+    },
+    "P4": {
+      "acceptable": false,
+      "bus_travel_time_s": {
+        "hi": 3.818773106004025,
+        "lo": 1.010526893995976,
+        "mean": 2.4146500000000004,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 17.26411906938183,
+        "lo": 7.92288093061817,
+        "mean": 12.5935,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 23.64482021350011,
+        "lo": 10.827179786499888,
+        "mean": 17.236,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 68.04243838445228,
+        "lo": 19.646561615547732,
+        "mean": 43.844500000000004,
+        "n": 20
+      },
+      "max_tailback_m_mean": 692.309,
+      "not_inserted": 0.0,
+      "share_over_trigger": 1.0,
+      "teleports": 0.0
+    },
+    "baseline": {
+      "bus_travel_time_s": 118.62294999999999,
+      "car_delay_s": 98.97585000000001,
+      "cars": 2462.6,
+      "max_tailback_m": 648.4645,
+      "share_over_trigger": 1.0
+    }
+  },
+  "night": {
+    "P1": {
+      "acceptable": true,
+      "bus_travel_time_s": {
+        "hi": 1.4750609268297825,
+        "lo": -1.0339609268297838,
+        "mean": 0.22054999999999936,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 1.1825987452355051,
+        "lo": 0.7310012547644958,
+        "mean": 0.9568000000000005,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 0.4915961131153207,
+        "lo": 0.3027038868846792,
+        "mean": 0.39714999999999995,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 2.1968495846094607,
+        "lo": -2.3338495846094585,
+        "mean": -0.06849999999999881,
+        "n": 20
+      },
+      "max_tailback_m_mean": 107.36749999999998,
+      "not_inserted": 0.0,
+      "share_over_trigger": 0.0,
+      "teleports": 0.0
+    },
+    "P2": {
+      "acceptable": true,
+      "bus_travel_time_s": {
+        "hi": 0.7805675373328201,
+        "lo": -1.270067537332824,
+        "mean": -0.24475000000000194,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 0.2960495384392736,
+        "lo": -0.1727495384392737,
+        "mean": 0.06164999999999994,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 0.12492122844612262,
+        "lo": -0.0695212284461225,
+        "mean": 0.027700000000000058,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 1.465807929905982,
+        "lo": -5.257807929905978,
+        "mean": -1.895999999999998,
+        "n": 20
+      },
+      "max_tailback_m_mean": 105.53999999999999,
+      "not_inserted": 0.0,
+      "share_over_trigger": 0.0,
+      "teleports": 0.0
+    },
+    "P3": {
+      "acceptable": true,
+      "bus_travel_time_s": {
+        "hi": 0.5573585900288788,
+        "lo": -1.9403585900288771,
+        "mean": -0.6914999999999992,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 0.1283992699841519,
+        "lo": -0.16649926998415177,
+        "mean": -0.01904999999999992,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 0.053481957631800345,
+        "lo": -0.06858195763180032,
+        "mean": -0.00754999999999999,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": -0.46281707065257915,
+        "lo": -7.981182929347418,
+        "mean": -4.221999999999999,
+        "n": 20
+      },
+      "max_tailback_m_mean": 103.21399999999998,
+      "not_inserted": 0.0,
+      "share_over_trigger": 0.0,
+      "teleports": 0.0
+    },
+    "P4": {
+      "acceptable": true,
+      "bus_travel_time_s": {
+        "hi": 0.7269635958333296,
+        "lo": -2.0190635958333285,
+        "mean": -0.6460499999999996,
+        "n": 20
+      },
+      "car_delay_s": {
+        "hi": 1.38316693445134,
+        "lo": 0.8227330655486598,
+        "mean": 1.1029499999999999,
+        "n": 20
+      },
+      "car_delay_veh_h_per_h": {
+        "hi": 0.5714988436265908,
+        "lo": 0.33980115637340924,
+        "mean": 0.45565,
+        "n": 20
+      },
+      "max_tailback_m": {
+        "hi": 57.0949966351383,
+        "lo": 50.63600336486169,
+        "mean": 53.8655,
+        "n": 20
+      },
+      "max_tailback_m_mean": 161.3015,
+      "not_inserted": 0.0,
+      "share_over_trigger": 0.0,
+      "teleports": 0.0
+    },
+    "baseline": {
+      "bus_travel_time_s": 108.85954999999997,
+      "car_delay_s": 14.084700000000002,
+      "cars": 745.05,
+      "max_tailback_m": 107.43599999999999,
+      "share_over_trigger": 0.0
+    }
+  },
+  "night_max_delay_hi": 1.38316693445134,
+  "night_sweep": {
+    "P1": {
+      "0.2": {
+        "max_tailback_m": 105.61299999999999,
+        "share_over_trigger": 0.0
+      },
+      "0.3": {
+        "max_tailback_m": 107.25099999999998,
+        "share_over_trigger": 0.0
+      },
+      "0.45": {
+        "max_tailback_m": 107.65,
+        "share_over_trigger": 0.0
+      },
+      "0.6": {
+        "max_tailback_m": 109.117,
+        "share_over_trigger": 0.0
+      },
+      "0.8": {
+        "max_tailback_m": 346.485,
+        "share_over_trigger": 1.0
+      },
+      "first_breach_fraction": 0.8,
+      "first_breach_share": 1.0,
+      "highest_ok_fraction": 0.6
+    },
+    "P2": {
+      "0.2": {
+        "max_tailback_m": 106.38899999999998,
+        "share_over_trigger": 0.0
+      },
+      "0.3": {
+        "max_tailback_m": 106.65199999999997,
+        "share_over_trigger": 0.0
+      },
+      "0.45": {
+        "max_tailback_m": 107.23999999999998,
+        "share_over_trigger": 0.0
+      },
+      "0.6": {
+        "max_tailback_m": 110.63399999999999,
+        "share_over_trigger": 0.0
+      },
+      "0.8": {
+        "max_tailback_m": 162.685,
+        "share_over_trigger": 0.1
+      },
+      "first_breach_fraction": 0.8,
+      "first_breach_share": 0.1,
+      "highest_ok_fraction": 0.6
+    },
+    "P3": {
+      "0.2": {
+        "max_tailback_m": 105.84699999999998,
+        "share_over_trigger": 0.0
+      },
+      "0.3": {
+        "max_tailback_m": 104.94500000000001,
+        "share_over_trigger": 0.0
+      },
+      "0.45": {
+        "max_tailback_m": 97.972,
+        "share_over_trigger": 0.0
+      },
+      "0.6": {
+        "max_tailback_m": 104.40899999999999,
+        "share_over_trigger": 0.0
+      },
+      "0.8": {
+        "max_tailback_m": 111.51999999999998,
+        "share_over_trigger": 0.0
+      },
+      "first_breach_fraction": null,
+      "first_breach_share": null,
+      "highest_ok_fraction": 0.8
+    },
+    "P4": {
+      "0.2": {
+        "max_tailback_m": 159.85100000000003,
+        "share_over_trigger": 0.0
+      },
+      "0.3": {
+        "max_tailback_m": 162.75100000000003,
+        "share_over_trigger": 0.0
+      },
+      "0.45": {
+        "max_tailback_m": 161.304,
+        "share_over_trigger": 0.0
+      },
+      "0.6": {
+        "max_tailback_m": 161.311,
+        "share_over_trigger": 0.0
+      },
+      "0.8": {
+        "max_tailback_m": 161.84700000000004,
+        "share_over_trigger": 0.0
+      },
+      "first_breach_fraction": null,
+      "first_breach_share": null,
+      "highest_ok_fraction": 0.8
+    },
+    "baseline": {
+      "0.2": {
+        "max_tailback_m": 106.569,
+        "share_over_trigger": 0.0
+      },
+      "0.3": {
+        "max_tailback_m": 106.58399999999999,
+        "share_over_trigger": 0.0
+      },
+      "0.45": {
+        "max_tailback_m": 109.29499999999999,
+        "share_over_trigger": 0.0
+      },
+      "0.6": {
+        "max_tailback_m": 104.03799999999998,
+        "share_over_trigger": 0.0
+      },
+      "0.8": {
+        "max_tailback_m": 116.85999999999999,
+        "share_over_trigger": 0.0
+      },
+      "first_breach_fraction": null,
+      "first_breach_share": null,
+      "highest_ok_fraction": 0.8
+    }
+  },
+  "seeds": 20,
+  "sweep_seeds": 10,
+  "trigger_m": 200
+}

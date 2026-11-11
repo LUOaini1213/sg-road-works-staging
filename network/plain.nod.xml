@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<nodes version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-369613.28,-150758.22" convBoundary="0.00,0.00,322.97,872.23" origBoundary="103.827978,1.361344,103.831653,1.377297" projParameter="+proj=utm +zone=48 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <node id="206250818" x="108.72" y="481.10" type="priority"/>
+    <node id="213271239" x="50.88" y="528.68" type="priority"/>
+    <node id="213279069" x="45.89" y="427.61" type="priority"/>
+    <node id="213279094" x="99.39" y="469.08" type="priority"/>
+    <node id="215283994" x="76.08" y="871.74" type="dead_end"/>
+    <node id="248894319" x="28.13" y="436.12" type="priority"/>
+    <node id="37437075.200" x="48.29" y="683.37" type="priority"/>
+    <node id="37437075.80" x="37.54" y="563.86" type="priority"/>
+    <node id="437822925" x="26.37" y="402.45" type="priority"/>
+    <node id="4592960021" x="293.00" y="467.90" type="dead_end"/>
+    <node id="4593407147" x="60.12" y="826.66" type="priority"/>
+    <node id="4684558079" x="322.97" y="450.26" type="dead_end"/>
+    <node id="4727961975" x="0.00" y="0.00" type="dead_end"/>
+    <node id="4727961976" x="19.21" y="13.17" type="dead_end"/>
+    <node id="4728140642" x="62.06" y="872.23" type="dead_end"/>
+    <node id="479747044.218" x="14.06" y="217.50" type="priority"/>
+    <node id="479747044.394" x="25.86" y="393.71" type="priority"/>
+    <node id="479769796.315" x="52.75" y="556.80" type="priority"/>
+    <node id="5950628756" x="51.74" y="543.14" type="priority"/>
+    <node id="75122489.200" x="30.87" y="228.19" type="priority"/>
+    <node id="75122489.80" x="39.46" y="347.88" type="priority"/>
+    <node id="cluster_206089580_206250869_206256147_206256176_#4more" x="42.90" y="474.28" type="traffic_light" tl="cluster_206089580_206250869_206256147_206256176_#4more" tlType="actuated"/>
+</nodes>

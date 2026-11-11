@@ -1,0 +1,1477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-11-08T19:25:06Z"/>
+
+  <node id="206089520" lat="1.3616830" lon="103.8282730"/>
+  <node id="206089521" lat="1.3634282" lon="103.8281806"/>
+  <node id="206089522" lat="1.3661345" lon="103.8283028"/>
+  <node id="206089579" lat="1.3647295" lon="103.8282037"/>
+  <node id="206089580" lat="1.3679241" lon="103.8284297">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="206250818" lat="1.3680194" lon="103.8289749"/>
+  <node id="206250869" lat="1.3680413" lon="103.8284368">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="206256139" lat="1.3631993" lon="103.8279782">
+    <tag k="created_by" v="JOSM"/>
+  </node>
+  <node id="206256147" lat="1.3679306" lon="103.8282705">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="206256170" lat="1.3645546" lon="103.8280642"/>
+  <node id="206256176" lat="1.3680462" lon="103.8282794">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="213271239" lat="1.3684495" lon="103.8284549"/>
+  <node id="213279069" lat="1.3675353" lon="103.8284105"/>
+  <node id="213279094" lat="1.3679106" lon="103.8288911">
+    <tag k="created_by" v="JOSM"/>
+  </node>
+  <node id="215279961" lat="1.3692946" lon="103.8283828"/>
+  <node id="215280024" lat="1.3702469" lon="103.8284697"/>
+  <node id="215280067" lat="1.3714361" lon="103.8285466"/>
+  <node id="215280122" lat="1.3726537" lon="103.8285398"/>
+  <node id="215280182" lat="1.3742641" lon="103.8284657"/>
+  <node id="215280297" lat="1.3758957" lon="103.8283769"/>
+  <node id="215280384" lat="1.3772367" lon="103.8282815"/>
+  <node id="215283766" lat="1.3759045" lon="103.8284907"/>
+  <node id="215283819" lat="1.3741075" lon="103.8285830"/>
+  <node id="215283863" lat="1.3737797" lon="103.8286046"/>
+  <node id="215283922" lat="1.3723639" lon="103.8286722"/>
+  <node id="215283953" lat="1.3719933" lon="103.8286779"/>
+  <node id="215283994" lat="1.3715527" lon="103.8286798"/>
+  <node id="215284036" lat="1.3697757" lon="103.8285500"/>
+  <node id="229185188" lat="1.3772967" lon="103.8283945"/>
+  <node id="243463507" lat="1.3678756" lon="103.8309186">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="both"/>
+  </node>
+  <node id="248894319" lat="1.3676122" lon="103.8282508"/>
+  <node id="248894392" lat="1.3765025" lon="103.8283486"/>
+  <node id="248894521" lat="1.3729460" lon="103.8285260"/>
+  <node id="436186778" lat="1.3677532" lon="103.8285904"/>
+  <node id="436186780" lat="1.3681956" lon="103.8286298"/>
+  <node id="437822923" lat="1.3672820" lon="103.8283923"/>
+  <node id="437822925" lat="1.3673076" lon="103.8282351"/>
+  <node id="437822936" lat="1.3671275" lon="103.8283784"/>
+  <node id="1318514046" lat="1.3630229" lon="103.8281918"/>
+  <node id="1793524794" lat="1.3670904" lon="103.8283735"/>
+  <node id="1793524795" lat="1.3680879" lon="103.8287603"/>
+  <node id="3662273884" lat="1.3677009" lon="103.8285256"/>
+  <node id="4000033099" lat="1.3615209" lon="103.8281800"/>
+  <node id="4592960004" lat="1.3676509" lon="103.8316534"/>
+  <node id="4592960009" lat="1.3676555" lon="103.8284884"/>
+  <node id="4592960010" lat="1.3678086" lon="103.8286648"/>
+  <node id="4592960011" lat="1.3681438" lon="103.8286930"/>
+  <node id="4592960012" lat="1.3682121" lon="103.8286139">
+    <tag k="crossing" v="marked"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="4592960013" lat="1.3679172" lon="103.8307046"/>
+  <node id="4592960014" lat="1.3679485" lon="103.8307912"/>
+  <node id="4592960015" lat="1.3680973" lon="103.8310194"/>
+  <node id="4592960016" lat="1.3680060" lon="103.8310580"/>
+  <node id="4592960017" lat="1.3679649" lon="103.8310773"/>
+  <node id="4592960019" lat="1.3678985" lon="103.8311524"/>
+  <node id="4592960020" lat="1.3678320" lon="103.8312675"/>
+  <node id="4592960021" lat="1.3679008" lon="103.8306312"/>
+  <node id="4592960022" lat="1.3679302" lon="103.8307474"/>
+  <node id="4592960023" lat="1.3680220" lon="103.8308914"/>
+  <node id="4592960024" lat="1.3680926" lon="103.8309478"/>
+  <node id="4592960082" lat="1.3678688" lon="103.8309891">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="both"/>
+  </node>
+  <node id="4593115091" lat="1.3679990" lon="103.8293150"/>
+  <node id="4593407147" lat="1.3711449" lon="103.8285366"/>
+  <node id="4593407148" lat="1.3706711" lon="103.8285038"/>
+  <node id="4593591196" lat="1.3731650" lon="103.8286336"/>
+  <node id="4684558078" lat="1.3677351" lon="103.8309714">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="both"/>
+  </node>
+  <node id="4684558079" lat="1.3677414" lon="103.8309006">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="both"/>
+  </node>
+  <node id="4727940658" lat="1.3629235" lon="103.8279886"/>
+  <node id="4727940659" lat="1.3622434" lon="103.8280467"/>
+  <node id="4727961974" lat="1.3639877" lon="103.8280247"/>
+  <node id="4727961975" lat="1.3636672" lon="103.8279999"/>
+  <node id="4727961976" lat="1.3637864" lon="103.8281725"/>
+  <node id="4727961977" lat="1.3636700" lon="103.8281714"/>
+  <node id="4728101896" lat="1.3679238" lon="103.8302496"/>
+  <node id="4728140642" lat="1.3715571" lon="103.8285538"/>
+  <node id="4732572283" lat="1.3758382" lon="103.8284404"/>
+  <node id="4749173450" lat="1.3614076" lon="103.8283571"/>
+  <node id="4749176273" lat="1.3627126" lon="103.8279998"/>
+  <node id="4749176274" lat="1.3627318" lon="103.8281920"/>
+  <node id="4811148465" lat="1.3613444" lon="103.8282319"/>
+  <node id="4952329153" lat="1.3651945" lon="103.8282412"/>
+  <node id="5138351655" lat="1.3622013" lon="103.8282071"/>
+  <node id="5159817123" lat="1.3673208" lon="103.8283959"/>
+  <node id="5175569970" lat="1.3633457" lon="103.8279799"/>
+  <node id="5175569971" lat="1.3633318" lon="103.8280173"/>
+  <node id="5175569972" lat="1.3633224" lon="103.8280551"/>
+  <node id="5175569973" lat="1.3633246" lon="103.8280895"/>
+  <node id="5175569974" lat="1.3633355" lon="103.8281302"/>
+  <node id="5175569975" lat="1.3633808" lon="103.8281846"/>
+  <node id="5176636767" lat="1.3729548" lon="103.8286450"/>
+  <node id="5611555989" lat="1.3678528" lon="103.8311200"/>
+  <node id="5628341914" lat="1.3697905" lon="103.8284253"/>
+  <node id="5646398513" lat="1.3677292" lon="103.8310348">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5646398514" lat="1.3678608" lon="103.8310609">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5646398517" lat="1.3679719" lon="103.8308381">
+    <tag k="crossing" v="zebra"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5646398518" lat="1.3679423" lon="103.8310967">
+    <tag k="crossing" v="zebra"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5646398520" lat="1.3678777" lon="103.8284276">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="5646398821" lat="1.3678784" lon="103.8282665">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="5646398822" lat="1.3679222" lon="103.8284741">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="5646398823" lat="1.3680389" lon="103.8284827">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="5646398846" lat="1.3643534" lon="103.8281748"/>
+  <node id="5646398850" lat="1.3624666" lon="103.8281960"/>
+  <node id="5646398851" lat="1.3619218" lon="103.8282305"/>
+  <node id="5646398863" lat="1.3617882" lon="103.8281254"/>
+  <node id="5646398893" lat="1.3653511" lon="103.8280973"/>
+  <node id="5660874342" lat="1.3658172" lon="103.8282820"/>
+  <node id="5660874343" lat="1.3656705" lon="103.8281289"/>
+  <node id="5661314124" lat="1.3646437" lon="103.8281950"/>
+  <node id="5661386001" lat="1.3620642" lon="103.8282148"/>
+  <node id="5684453764" lat="1.3668528" lon="103.8282041"/>
+  <node id="5933156198" lat="1.3665173" lon="103.8283311"/>
+  <node id="5936172380" lat="1.3758439" lon="103.8284067"/>
+  <node id="5936172381" lat="1.3758496" lon="103.8284682"/>
+  <node id="5950628756" lat="1.3685803" lon="103.8284625"/>
+  <node id="5953032847" lat="1.3677829" lon="103.8284220"/>
+  <node id="5977544868" lat="1.3648963" lon="103.8280815"/>
+  <node id="5993791129" lat="1.3716296" lon="103.8285565">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+    <tag k="traffic_signals:vibration" v="yes"/>
+  </node>
+  <node id="5993791130" lat="1.3716267" lon="103.8286796">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+    <tag k="traffic_signals:vibration" v="yes"/>
+  </node>
+  <node id="6063424342" lat="1.3679728" lon="103.8295771"/>
+  <node id="6092667617" lat="1.3732368" lon="103.8286302">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6092667618" lat="1.3730473" lon="103.8285225">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6771738501" lat="1.3678811" lon="103.8293141"/>
+  <node id="7128552710" lat="1.3685295" lon="103.8283132">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="Before Adana @ Thomson"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="7168542312" lat="1.3714606" lon="103.8286716"/>
+  <node id="7414143532" lat="1.3682116" lon="103.8284457">
+    <tag k="direction" v="forward"/>
+    <tag k="highway" v="speed_camera"/>
+    <tag k="maxspeed" v="60"/>
+  </node>
+  <node id="7432041219" lat="1.3638387" lon="103.8281727"/>
+  <node id="7432041220" lat="1.3638375" lon="103.8280131"/>
+  <node id="8650921048" lat="1.3729075" lon="103.8286504"/>
+  <node id="10218821691" lat="1.3718088" lon="103.8285570"/>
+  <node id="12208477094" lat="1.3703197" lon="103.8284743"/>
+  <node id="12208477097" lat="1.3705240" lon="103.8284943"/>
+  <node id="12208481203" lat="1.3707773" lon="103.8285113"/>
+  <node id="12208481208" lat="1.3710578" lon="103.8285295"/>
+  <node id="13597378446" lat="1.3758635" lon="103.8283904"/>
+  <node id="13597378447" lat="1.3758764" lon="103.8284807"/>
+  <node id="13609436328" lat="1.3727548" lon="103.8286565"/>
+  <node id="13609436335" lat="1.3726818" lon="103.8286594"/>
+  <node id="13912461404" lat="1.3676102" lon="103.8284597"/>
+  <node id="13912461416" lat="1.3650629" lon="103.8280870">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13912461417" lat="1.3651285" lon="103.8282359">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13912461418" lat="1.3663716" lon="103.8281949"/>
+  <node id="13912461426" lat="1.3671341" lon="103.8282251"/>
+  <node id="14085029250" lat="1.3770113" lon="103.8283090"/>
+  <node id="14085029252" lat="1.3770049" lon="103.8284384"/>
+  <node id="14320192120" lat="1.3647169" lon="103.8280724"/>
+  <way id="19780542">
+    <nd ref="213271239"/>
+    <nd ref="7414143532"/>
+    <nd ref="206250869"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through"/>
+  </way>
+  <way id="19793212">
+    <nd ref="206256176"/>
+    <nd ref="206250869"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="20167938">
+    <nd ref="213271239"/>
+    <nd ref="4592960012"/>
+    <nd ref="436186780"/>
+    <nd ref="4592960011"/>
+    <nd ref="1793524795"/>
+    <nd ref="206250818"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="20168632">
+    <nd ref="213279094"/>
+    <nd ref="4592960010"/>
+    <nd ref="436186778"/>
+    <nd ref="3662273884"/>
+    <nd ref="4592960009"/>
+    <nd ref="13912461404"/>
+    <nd ref="213279069"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="37372205">
+    <nd ref="437822923"/>
+    <nd ref="437822936"/>
+    <tag k="bridge" v="yes"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="layer" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="37437075">
+    <nd ref="206256176"/>
+    <nd ref="7128552710"/>
+    <nd ref="215279961"/>
+    <nd ref="5628341914"/>
+    <nd ref="215280024"/>
+    <nd ref="12208477094"/>
+    <nd ref="12208477097"/>
+    <nd ref="4593407148"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="37437076">
+    <nd ref="5933156198"/>
+    <nd ref="206089522"/>
+    <nd ref="5660874342"/>
+    <nd ref="4952329153"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|through|through"/>
+  </way>
+  <way id="75122488">
+    <nd ref="437822925"/>
+    <nd ref="248894319"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through;right|right"/>
+  </way>
+  <way id="75122489">
+    <nd ref="213279069"/>
+    <nd ref="5159817123"/>
+    <nd ref="437822923"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="75122490">
+    <nd ref="213279094"/>
+    <nd ref="5646398822"/>
+    <nd ref="206089580"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="right|right"/>
+  </way>
+  <way id="175840031">
+    <nd ref="206250818"/>
+    <nd ref="4593115091"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="175840067">
+    <nd ref="206256147"/>
+    <nd ref="206256176"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="464147131">
+    <nd ref="4592960015"/>
+    <nd ref="4592960016"/>
+    <nd ref="4592960017"/>
+    <nd ref="5646398518"/>
+    <nd ref="4592960019"/>
+    <nd ref="4592960020"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left"/>
+  </way>
+  <way id="464147132">
+    <nd ref="4592960021"/>
+    <nd ref="4592960013"/>
+    <nd ref="4592960022"/>
+    <nd ref="4592960014"/>
+    <nd ref="5646398517"/>
+    <nd ref="4592960023"/>
+    <nd ref="4592960024"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="479744113">
+    <nd ref="4727940658"/>
+    <nd ref="206256139"/>
+    <nd ref="5175569970"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="479744114">
+    <nd ref="4727940659"/>
+    <nd ref="4749176273"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|through|through|right"/>
+  </way>
+  <way id="479744115">
+    <nd ref="1318514046"/>
+    <nd ref="4749176274"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="479747044">
+    <nd ref="4727961975"/>
+    <nd ref="7432041220"/>
+    <nd ref="4727961974"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="4.5"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="479747045">
+    <nd ref="5977544868"/>
+    <nd ref="13912461416"/>
+    <nd ref="5646398893"/>
+    <nd ref="5660874343"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|through|through"/>
+  </way>
+  <way id="479747046">
+    <nd ref="4727961976"/>
+    <nd ref="4727961977"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="4.5"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|through|through|right"/>
+  </way>
+  <way id="479747047">
+    <nd ref="4727961977"/>
+    <nd ref="206089521"/>
+    <nd ref="5175569975"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|through|through|right"/>
+  </way>
+  <way id="479762180">
+    <nd ref="4592960021"/>
+    <nd ref="243463507"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through"/>
+  </way>
+  <way id="479762184">
+    <nd ref="4728101896"/>
+    <nd ref="4592960021"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="479766320">
+    <nd ref="6092667618"/>
+    <nd ref="215280182"/>
+    <nd ref="215280297"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="479766321">
+    <nd ref="4593407147"/>
+    <nd ref="215280067"/>
+    <nd ref="4728140642"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through|right"/>
+  </way>
+  <way id="479769796">
+    <nd ref="215283994"/>
+    <nd ref="7168542312"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="480255894">
+    <nd ref="229185188"/>
+    <nd ref="14085029252"/>
+    <nd ref="215283766"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|none|none|right"/>
+  </way>
+  <way id="480255895">
+    <nd ref="215283766"/>
+    <nd ref="215283819"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="480255896">
+    <nd ref="215283766"/>
+    <nd ref="13597378447"/>
+    <nd ref="5936172381"/>
+    <nd ref="4732572283"/>
+    <nd ref="5936172380"/>
+    <nd ref="13597378446"/>
+    <nd ref="215280297"/>
+    <tag k="bus" v="no"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="480256073">
+    <nd ref="248894392"/>
+    <nd ref="14085029250"/>
+    <nd ref="215280384"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="4.5"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="482041667">
+    <nd ref="248894319"/>
+    <nd ref="5646398821"/>
+    <nd ref="206256147"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="5"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through|right|right"/>
+  </way>
+  <way id="482041675">
+    <nd ref="215283819"/>
+    <nd ref="215283863"/>
+    <nd ref="6092667617"/>
+    <nd ref="4593591196"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through"/>
+  </way>
+  <way id="482044344">
+    <nd ref="206089520"/>
+    <nd ref="4749173450"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="482044345">
+    <nd ref="4000033099"/>
+    <nd ref="5646398863"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="482044346">
+    <nd ref="4811148465"/>
+    <nd ref="4000033099"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="482044983">
+    <nd ref="4749176273"/>
+    <nd ref="4727940658"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="none|through|through|right"/>
+  </way>
+  <way id="482044984">
+    <nd ref="4749176274"/>
+    <nd ref="5646398850"/>
+    <nd ref="5138351655"/>
+    <nd ref="5661386001"/>
+    <nd ref="5646398851"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="482046505">
+    <nd ref="206250869"/>
+    <nd ref="206089580"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="482046506">
+    <nd ref="206250869"/>
+    <nd ref="5646398823"/>
+    <nd ref="206250818"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="528886796">
+    <nd ref="243463507"/>
+    <nd ref="4592960082"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="533485052">
+    <nd ref="5175569975"/>
+    <nd ref="5175569974"/>
+    <nd ref="5175569973"/>
+    <nd ref="5175569972"/>
+    <nd ref="5175569971"/>
+    <nd ref="5175569970"/>
+    <tag k="bus" v="no"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="536925739">
+    <nd ref="215280297"/>
+    <nd ref="248894392"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="536925741">
+    <nd ref="5176636767"/>
+    <nd ref="8650921048"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="536925742">
+    <nd ref="4728140642"/>
+    <nd ref="5993791129"/>
+    <nd ref="10218821691"/>
+    <nd ref="215280122"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="536925862">
+    <nd ref="206089580"/>
+    <nd ref="5646398520"/>
+    <nd ref="5953032847"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="536925866">
+    <nd ref="206089580"/>
+    <nd ref="206256147"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="536925871">
+    <nd ref="4684558079"/>
+    <nd ref="6771738501"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="536925876">
+    <nd ref="4684558078"/>
+    <nd ref="4684558079"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="537159985">
+    <nd ref="5175569970"/>
+    <nd ref="4727961975"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="537159988">
+    <nd ref="5175569975"/>
+    <nd ref="1318514046"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="628457698">
+    <nd ref="4952329153"/>
+    <nd ref="13912461417"/>
+    <nd ref="206089579"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="628457699">
+    <nd ref="5646398846"/>
+    <nd ref="7432041219"/>
+    <nd ref="4727961976"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="4.5"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="628457700">
+    <nd ref="437822936"/>
+    <nd ref="1793524794"/>
+    <nd ref="5933156198"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="628481688">
+    <nd ref="5646398851"/>
+    <nd ref="206089520"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="630137652">
+    <nd ref="4593407148"/>
+    <nd ref="12208481203"/>
+    <nd ref="12208481208"/>
+    <nd ref="4593407147"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="630436734">
+    <nd ref="5953032847"/>
+    <nd ref="213279069"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="630870971">
+    <nd ref="4592960082"/>
+    <nd ref="5646398514"/>
+    <nd ref="5611555989"/>
+    <nd ref="4592960020"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="633202450">
+    <nd ref="5660874343"/>
+    <nd ref="13912461418"/>
+    <nd ref="5684453764"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="633202451">
+    <nd ref="4727961974"/>
+    <nd ref="206256170"/>
+    <nd ref="14320192120"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="633202453">
+    <nd ref="13912461426"/>
+    <nd ref="437822925"/>
+    <tag k="bridge" v="yes"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="layer" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through;right"/>
+  </way>
+  <way id="634493368">
+    <nd ref="4593115091"/>
+    <nd ref="6063424342"/>
+    <nd ref="4728101896"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="634499819">
+    <nd ref="4592960004"/>
+    <nd ref="5646398513"/>
+    <nd ref="4684558078"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|right|right"/>
+  </way>
+  <way id="641149319">
+    <nd ref="248894521"/>
+    <nd ref="6092667618"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="641149320">
+    <nd ref="4593591196"/>
+    <nd ref="5176636767"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="661056293">
+    <nd ref="5646398863"/>
+    <nd ref="4727940659"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="661060670">
+    <nd ref="206089579"/>
+    <nd ref="5661314124"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="721661195">
+    <nd ref="5950628756"/>
+    <nd ref="213271239"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left|through|through|through"/>
+  </way>
+  <way id="721886887">
+    <nd ref="215280122"/>
+    <nd ref="248894521"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="721889421">
+    <nd ref="6771738501"/>
+    <nd ref="213279094"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="70"/>
+    <tag k="name" v="Ang Mo Kio Avenue 1"/>
+    <tag k="name:zh" v="宏茂桥1道"/>
+    <tag k="note" v="Part of route estimated ???"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="source" v="Yahoo aerial images"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left|right|right"/>
+  </way>
+  <way id="793764996">
+    <nd ref="5661314124"/>
+    <nd ref="5646398846"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="816056170">
+    <nd ref="7168542312"/>
+    <nd ref="215284036"/>
+    <nd ref="5950628756"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1050218412">
+    <nd ref="8650921048"/>
+    <nd ref="13609436328"/>
+    <nd ref="13609436335"/>
+    <nd ref="215283922"/>
+    <nd ref="215283953"/>
+    <nd ref="5993791130"/>
+    <nd ref="215283994"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+  </way>
+  <way id="1526444828">
+    <nd ref="5684453764"/>
+    <nd ref="13912461426"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="through|through|through;right"/>
+  </way>
+  <way id="1571866682">
+    <nd ref="14320192120"/>
+    <nd ref="5977544868"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:bus" v="1"/>
+    <tag k="lanes:bus:conditional" v="1 @ (Mo-Fr 07:30-09:30,17:00-20:00)"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Upper Thomson Road"/>
+    <tag k="name:en" v="Upper Thomson Road"/>
+    <tag k="name:zh" v="汤申路上段"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+
+</osm>

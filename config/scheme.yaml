@@ -1,0 +1,167 @@
+# Scheme definition for the desk study. Every rule value carries the document, clause and page it was read from.
+# Page numbers: "p" = printed page number, "pdf" = page index in the PDF file. Documents are listed in docs/sources.md.
+
+site:
+  name: Upper Thomson Road / Ang Mo Kio Avenue 1 (signalised T-junction)
+  osm_file: data/osm/utr_amk1.osm
+  # lon_min, lat_min, lon_max, lat_max: model boundary (about 390 m north, 450 m south, 230 m east of the junction)
+  boundary: [103.82782, 1.36387, 103.83043, 1.37147]
+  speed_limit_kmh: 60          # OSM maxspeed on Upper Thomson Road (to be confirmed against the gazetted limit)
+  lane_width_m: 3.5            # ASSUMPTION for quantities and sketches only; not taken from an LTA document
+  junction: cluster_206089580_206250869_206256147_206256176_#4more
+  # OSM ways tagged with a kerbside bus lane (lanes:bus:conditional = Mo-Fr 07:30-09:30,17:00-20:00)
+  # Network pieces whose kerb lane is bus-only in the AM window. The first 80 m after the slip-road merge
+  # (piece "75122489") is left open to cars in the model so that slip-road traffic can merge.
+  bus_lane_edges: ["536925862#1", "75122489@80", "75122489@200", "479747044"]
+  extra_splits: {"479747044": [218.0]}   # NB approach: OSM bus lane ends where way 479747045 ends
+
+# Connection fixes at the joined junction: netconvert's turn-lane guess sent the AMK Ave 1 right-turn lanes to the
+# southbound exit and gave the northbound approach three right-turn lanes. OSM turn:lanes say
+# "through|through|through|right|right" (NB) and "right|right" (AMK Ave 1 westbound).
+connections:
+  replace_from: ["482041667#0", "75122490#0", "75122488"]
+  add:
+    - ["482041667#0", 0, "37437075", 0]
+    - ["482041667#0", 1, "37437075", 1]
+    - ["482041667#0", 2, "37437075", 2]
+    - ["482041667#0", 3, "482046506#1", 1]
+    - ["482041667#0", 4, "482046506#1", 2]
+    - ["75122490#0", 0, "37437075", 1]
+    - ["75122490#0", 1, "37437075", 2]
+    - ["75122488", 0, "482041667#0", 0]
+    - ["75122488", 1, "482041667#0", 1]
+    - ["75122488", 2, "482041667#0", 2]
+    - ["75122488", 2, "482041667#0", 3]
+    - ["75122488", 3, "482041667#0", 3]
+    - ["75122488", 3, "482041667#0", 4]
+
+ttm_rules:
+  merging_taper_m: {value: {40: 20, 50: 40, 60: 80, 70: 120, 80: 150, 90: 200}, ref: "TTC Table 3-3, cl. 3-5.3 (p15, pdf16)"}
+  longitudinal_buffer_m: {value: {40: 10, 50: 10, 60: 20, 70: 30, 80: 60}, ref: "TTC Table 3-1, cl. 3-5.2 (p13, pdf14)"}
+  lateral_buffer_m: {value: {60: {desirable: 0.5, absolute: 0.3}, 70: {desirable: 0.9, absolute: 0.6}}, ref: "TTC Table 3-2 (p13, pdf14)"}
+  sign_distance_m: {value: {50: [240, 180, 120], 60: [320, 240, 160], 70: [400, 300, 200]}, ref: "TTC Table 3-6, cl. 3-5.8 (p16, pdf17); 1st, 2nd, 3rd sign upstream of taper start"}
+  end_taper_m: {value: {50: 20, 60: 40, 70: 60}, ref: "TTC App. II Table 18 'e' (pdf47)"}
+  end_taper_min_m: {value: 30, ref: "TTC Table 3-7, cl. 3-5.10 (p17, pdf18): major arterial 1:10 or min 30 m"}
+  cone_spacing_m: {value: {activity: 6, taper: 3}, ref: "TTC Summary of delineation devices, major roads (p30, pdf31)"}
+  cone_min_height_mm: {value: 700, ref: "TTC cl. 4-8.2 (p27, pdf28)"}
+  sign_min_size_mm: {value: 900, ref: "TTC cl. 4-2.1, other roads (p24, pdf25)"}
+  advance_signs_per_approach: {value: 3, ref: "TTC cl. 3-5.7, Table 3-4 (p16, pdf17)"}
+  coming_your_way_days: {value: 7, ref: "TTC App. II drawing notes (pdf47-48)"}
+  peak_hours: {value: ["06:00-09:30", "17:00-20:00"], days: Mon-Sat, ref: "TTC cl. 1-5 definitions (p6, pdf7); WPS cl. 6.10.1 (p36)"}
+  tailback_trigger_m: {value: 200, ref: "WPS cl. 6.11.2(1) (p36)"}
+  cycles_trigger: {value: 3, ref: "WPS cl. 6.11.2(2) (p36)"}
+
+phases:
+  P1:
+    approaches_signed: 1   # approaches that need advance signs (TTC cl. 3-5.8(1); arrow plates per Table 3-5)
+    title: SB approach - utility duct crossing and approach resurfacing
+    carriageway: UTR southbound approach (north arm)
+    path: sb_approach        # closure measured upstream from the stop line
+    side: offside            # representative stage: fast lane; the crossing proceeds one lane per stage
+    work_area_m: 30
+    closure_from: stop_line
+    lanes_resurfaced: 3
+    resurfacing_length_m: 50
+    duct_crossing: true
+    bus_stops_affected: []
+  P2:
+    approaches_signed: 1   # approaches that need advance signs (TTC cl. 3-5.8(1); arrow plates per Table 3-5)
+    title: NB approach - resurfacing of the right-turn pocket
+    carriageway: UTR northbound approach (south arm)
+    path: nb_approach
+    side: offside
+    work_area_m: 35
+    closure_from: stop_line
+    lanes_resurfaced: 5
+    resurfacing_length_m: 35
+    duct_crossing: false
+    bus_stops_affected: []
+  P3:
+    approaches_signed: 2   # approaches that need advance signs (TTC cl. 3-5.8(1); arrow plates per Table 3-5)
+    title: NB exit - slow-lane closure after the junction, resurfacing
+    carriageway: UTR northbound exit (north arm)
+    path: nb_exit
+    side: kerb
+    work_area_m: 100
+    closure_from: junction_exit
+    lanes_resurfaced: 3
+    resurfacing_length_m: 100
+    duct_crossing: false
+    bus_stops_affected: ["56011"]
+  P4:
+    approaches_signed: 2   # approaches that need advance signs (TTC cl. 3-5.8(1); arrow plates per Table 3-5)
+    title: SB exit - slow-lane (bus-lane) closure after the slip-road merge, resurfacing
+    carriageway: UTR southbound exit (south arm)
+    path: sb_exit
+    side: kerb
+    work_area_m: 100
+    closure_from: slip_merge
+    lanes_resurfaced: 3
+    resurfacing_length_m: 100
+    duct_crossing: false
+    bus_stops_affected: ["53099"]
+  P5:
+    title: Road markings, detector loops, close-out (mobile, not simulated)
+    simulated: false
+
+paths:   # first edge is the downstream end; edges are followed upstream along the main movement
+  sb_approach: ["19780542", "721661195", "479769796"]
+  nb_approach: ["482041667#0", "75122488", "479747044"]
+  nb_exit: ["37437075"]
+  sb_exit: ["75122489"]
+queue_paths:  # used for tailbacks, downstream to upstream; exit edges chain into the approach
+  UTR SB: ["75122489", "536925862#1", "19780542", "721661195", "479769796"]
+  UTR NB: ["37437075", "482041667#0", "75122488", "479747044"]
+  AMK1 WB: ["75122490#0", "536925871"]
+
+bus_stops:   # DataMall stop codes; positions are projected onto the network
+  "56019": {edge: "479769796", name: Bef Ang Mo Kio Ave 1}
+  "53099": {edge: "75122489", name: Aft Ang Mo Kio Ave 1}
+  "53091": {edge: "479747044", name: Bef Ang Mo Kio Ave 1 (NB)}
+  "56011": {edge: "37437075", name: Bef Adana @ Thomson}
+bus_dwell_s: 20              # ASSUMPTION; stops modelled as bays (buses leave the lane while dwelling)
+
+demand:
+  # Lane-based turning split at the stop line (OSM turn:lanes), equal flow per lane: ASSUMPTION
+  sb_split: {through: 0.75, left: 0.25}
+  nb_split: {through: 0.6, right: 0.4}
+  wb_split: {left: 0.3333333, right: 0.6666667}
+  wb_lanes: 3
+  nb_lanes: 5
+  calibration_grid_sb: [1600, 1900, 2200, 2500, 2800, 3100]
+  calibration_grid_nb: [800, 1200, 1600, 2000, 2400]
+  calibration_grid_sb_refine: [2300, 2600, 2900, 3200, 3500]
+  calibration_seeds: [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010]
+  night_fraction: 0.3          # ASSUMPTION: 22:00-23:00 car demand as a share of the calibrated AM peak hour
+  night_fraction_sweep: [0.2, 0.3, 0.45, 0.6, 0.8]
+  seeds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  sweep_seeds: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+simulation:
+  step_s: 1.0
+  warmup_s: 300
+  measure_s: 1800
+  end_cap_s: 6000
+  vehicle_space_m: 7.5         # SUMO default car length 5 m + minGap 2.5 m, used for the insertion backlog
+
+schedule:
+  unit: working shifts
+  rates:   # ILLUSTRATIVE production rates, not sourced
+    resurfacing_m2_per_shift: 450
+    duct_crossing_lanes_per_shift: 1
+    marking_shifts_per_phase: 1
+    p5_extra_shifts: 2          # loop reinstatement/testing and close-out
+    asphalt_thickness_m: 0.05   # WPS cl. 8.2.2 (p47): minimum 50 mm for W3B
+  activities:   # id: [description, duration or "auto", predecessors, lag after predecessors]
+    A: ["Desk study and traffic control plan design", 10, [], 0]
+    B: ["In-principle pre-consultation submission and review (WPS cl. 3.1.2)", 20, [A], 0]
+    C: ["Waiver request for occupation affecting two directions (WPS cl. 6.9.5)", 15, [A], 0]
+    D: ["Detector-loop notification lead time (WPS cl. 8.6.2: 6 weeks)", 30, [A], 0]
+    E: ["NEA permission and stakeholder notification (WPS cl. 6.10.2, 8.1.6)", 5, [B], 0]
+    F: ["'Coming your way' signs up before works (TTC App. II: 7 days)", 5, [E], 0]
+    G: ["Mobilisation and device procurement", 3, [B], 0]
+    P1: ["P1 works", auto, [F, G, D], 0]
+    P2: ["P2 works", auto, [P1], 0]
+    P3: ["P3 works", auto, [P2, C], 0]
+    P4: ["P4 works", auto, [P3, C], 0]
+    P5: ["P5 markings, loop reinstatement and testing, close-out", auto, [P4], 0]
