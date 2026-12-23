@@ -22,6 +22,47 @@ def test_chain_takes_longest_and_handles_upstream_queue():
         metrics.longest_chain([1], [1, 2])
 
 
+def test_lane_queue_ignores_a_vehicle_stopped_alone_in_mid_block():
+    bus_at_bay = (22.6, 12.0, 0.0)
+    assert metrics.lane_queue([bus_at_bay], 119.85, 20) == 0
+    queue = [(119.0, 5.0, 0.0), (111.5, 5.0, 0.0)]
+    assert metrics.lane_queue(queue + [bus_at_bay], 119.85, 20) == pytest.approx(119.85 - 106.5)
+
+
+def test_lane_queue_runs_through_moving_vehicles_to_the_last_halted_one():
+    vehs = [(95, 5.0, 8.0), (80, 5.0, 4.0), (70, 5.0, 0.0), (60, 5.0, 3.0)]
+    assert metrics.lane_queue(vehs, 100, 20) == 35                 # to the rear of the halted car at 70 m
+    assert metrics.lane_queue([(80, 5.0, 0.0)], 100, 20) == 25     # a gap equal to the limit still joins
+    assert metrics.lane_queue([(79, 5.0, 0.0)], 100, 20) == 0
+    assert metrics.lane_queue([(98, 5.0, 0.0), (91, 5.0, 0.0), (3, 5.0, 0.0)], 100, 100) == 100   # never past the lane
+
+
+def _tailback(tmp_path, vehicles, parked):
+    rows = "".join(f'<vehicle id="{i}" type="{k}" lane="e_0" pos="{p}" speed="{v}"/>' for i, k, p, v in vehicles)
+    f = tmp_path / "fcd.xml"
+    f.write_text(f'<fcd-export><timestep time="5.00">{rows}</timestep><timestep time="10.00"><vehicle id="late" '
+                 'type="car" lane="e_0" pos="1.0" speed="0"/></timestep></fcd-export>')
+    best, reached = metrics.tailbacks(f, parked, {"p": ["e"]}, {"e_0": "e"}, {"e": 100.0}, [], {}, {"e": 1}, 7.5, 20, 0, 10)
+    assert not reached["p"]
+    return best["p"]
+
+
+def test_tailback_leaves_out_buses_at_stops(tmp_path):
+    cars = [("c1", "car", 99.0, 0.0), ("c2", "car", 91.5, 0.0)]
+    assert _tailback(tmp_path, cars, {}) == 13.5
+    assert _tailback(tmp_path, [("b", "bus", 40.0, 0.0)], {}) == 0
+    # parked in a bay right behind the queue: off the lane between start and end, on it afterwards
+    bay = cars + [("b", "bus", 80.0, 0.0)]
+    assert _tailback(tmp_path, bay, {"b": [(0.0, 9.0)]}) == 13.5
+    assert _tailback(tmp_path, bay, {"b": [(0.0, 5.0)]}) == 32
+
+
+def test_parse_stops(tmp_path):
+    f = tmp_path / "stops.xml"
+    f.write_text('<stops><stopinfo id="b" started="3.00" ended="23.00"/><stopinfo id="b" started="60" ended="80"/></stops>')
+    assert metrics.parse_stops(f) == {"b": [(3.0, 23.0), (60.0, 80.0)]}
+
+
 def test_backlog_and_speed():
     assert metrics.backlog_m(10, 2, 7.5) == 37.5
     with pytest.raises(ValueError):

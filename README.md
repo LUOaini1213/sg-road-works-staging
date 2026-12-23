@@ -6,8 +6,17 @@ resurfacing and utility-duct scheme at the Upper Thomson Road / Ang Mo Kio Avenu
 > **Personal desk study on public data.** This is not an LTA project, not a submitted traffic control plan and not
 > engineering advice. The scope of works is invented for practice; the road layout comes from OpenStreetMap, the
 > traffic calibration from LTA DataMall speed bands, and the TTM dimensions from LTA's published codes of practice.
-> Every number in this README is filled in from a file in `results/` by `scripts/render_readme.py`, and
-> `tests/test_results.py` fails if the README and the results disagree.
+> Results and design values in this README are filled in from files in `results/` by `scripts/render_readme.py`, and
+> `tests/test_results.py` fails if they disagree; clause numbers, dates and stop codes are typed by hand.
+
+**What was found** (one junction, simulated, with an assumed night demand):
+
+- Four one-lane night closures and a marking phase: 5 + 2 + 3 + 3 + 6 shifts on site, 59 working shifts with the approval lead times.
+- At 30% of the AM peak demand, the closures add at most 1.4 s per car (upper 95% bound) and no run reaches the
+  200 m tailback at which the code requires the lane to be reopened.
+- The southbound fast-lane closure P1 has the least margin: every run breaches the 200 m trigger at 80% of AM demand, none at 60% (10 seeds each).
+- Main limits: the night demand is assumed, not counted; the AM demand is inferred from two speed-band links; signal
+  timings are not the real ones; nothing was checked on site.
 
 ![site plan](figures/site_plan.png)
 
@@ -58,7 +67,7 @@ T-junction" arrangement, and carry advance signs with arrow plates on both feedi
 ## Traffic impact (SUMO)
 
 **Model.** SUMO 1.28.0 network built by netconvert from the OSM extract (left-hand traffic, junction cluster
-joined, turn lanes from OSM `turn:lanes`, three connections corrected by hand). Signals: netconvert's gap-actuated
+joined, turn lanes from OSM `turn:lanes`, lane connections of three approach edges corrected by hand). Signals: netconvert's gap-actuated
 plan. Kerbside bus lanes from OSM are bus-only in the AM window. Scheduled buses on all six turning movements use the
 DataMall service frequencies; stops are modelled as bays with a 20 s dwell.
 
@@ -84,23 +93,24 @@ from 20% to 80%. Buses run at the after-19:00 frequencies.
 **Runs.** Each phase is compared with the baseline run that used the same seed (common random numbers);
 20 paired seeds per phase and window, a 300 s warm-up and a
 30-minute measured period. Delay = time loss + waiting time before entering the network.
-Tailback = longest contiguous queue on any approach in the measured period, extended by the vehicles waiting at
-the model boundary.
+Tailback = longest queue on any approach in the measured period: from the downstream end of a lane back to the rear of
+the last halted vehicle, followed only while the gap between vehicles is at most 20 m, chained over full edges and
+extended by the vehicles waiting at the model boundary. Buses standing in a bay do not count.
 
 ![impacts](figures/impacts.png)
 
 | Phase | Window | Change in car delay, s/veh (95% CI) | Change in bus travel time, s | Max tailback, m | Runs over 200 m |
 |---|---|---|---|---|---|
-| baseline | night | 14.1 s/veh | – | 107 | 0% |
-| P1 | night | +1.0 (0.7 to 1.2) | +0.2 | 107 | 0% |
-| P2 | night | +0.1 (-0.2 to 0.3) | -0.2 | 106 | 0% |
-| P3 | night | -0.0 (-0.2 to 0.1) | -0.7 | 103 | 0% |
-| P4 | night | +1.1 (0.8 to 1.4) | -0.6 | 161 | 0% |
-| baseline | AM peak | 99.0 s/veh | – | 648 | 100% |
-| P1 | AM peak* | +565.0 (548.6 to 581.3) | +2.2 | 2,017 | 100% |
-| P2 | AM peak* | +107.4 (98.9 to 115.9) | +31.8 | 966 | 100% |
-| P3 | AM peak* | -0.6 (-6.2 to 5.0) | -0.5 | 635 | 100% |
-| P4 | AM peak* | +12.6 (7.9 to 17.3) | +2.4 | 692 | 100% |
+| baseline | night | 14.1 s/veh | – | 28 | 0% |
+| P1 | night | +1.0 (0.7 to 1.2) | +0.2 | 41 | 0% |
+| P2 | night | +0.1 (-0.2 to 0.3) | -0.2 | 27 | 0% |
+| P3 | night | -0.0 (-0.2 to 0.1) | -0.7 | 28 | 0% |
+| P4 | night | +1.1 (0.8 to 1.4) | -0.6 | 40 | 0% |
+| baseline | AM peak | 99.0 s/veh | – | 627 | 100% |
+| P1 | AM peak* | +565.0 (548.6 to 581.3) | +2.2 | 2,012 | 100% |
+| P2 | AM peak* | +107.4 (98.9 to 115.9) | +31.8 | 953 | 100% |
+| P3 | AM peak* | -0.6 (-6.2 to 5.0) | -0.5 | 618 | 100% |
+| P4 | AM peak* | +12.6 (7.9 to 17.3) | +2.4 | 678 | 100% |
 
 \* Counterfactual: lane occupation in peak hours is not permitted (WPS cl. 6.10.1); these rows show why.
 
@@ -109,16 +119,15 @@ the model boundary.
   200 m trigger, and the upper 95% bound of the extra delay is at most 1.4 s per car.
 - The margin depends on the night demand. In the night sweep (10 seeds per point) the
   southbound fast-lane closure P1 stays under the trigger up to 60% of AM demand and
-  breaches it at 80% (100% of runs); P2 first breaches at
-  80% (10% of runs); P3 and P4 did not breach up to
-  80%. A night count before P1 would confirm the assumed 30%.
+  breaches it at 80% (100% of runs); P2, P3 and P4 did not breach up to
+  80%, but the largest single run came to 178 m. A night count before P1 is needed to check the assumed 30%.
 - In the AM peak the junction is already over the trigger without works (100% of runs, mean
-  maximum tailback 648 m), so it is a "demand at peak > capacity" case
+  maximum tailback 627 m), so it is a "demand at peak > capacity" case
   (TTC Summary of Design Considerations): no peak-hour occupation, and no long-term closure without temporary
-  widening. Holding P1 into the peak would add 565 s per car and 1,368 m of
+  widening. Holding P1 into the peak would add 565 s per car and 1,385 m of
   tailback (paired means); P2 would add 107 s per car and 32 s per bus.
-- P4 closes the bus lane: at night it lengthens the southbound queue by 54 m on
-  average (paired), and stop 53099 must move past the end taper; bus operators need notice (WPS cl. 4.6.3).
+- P4 closes the bus lane: at night it lengthens the longest queue by 12 m on
+  average (paired; P1: 13 m), and stop 53099 must move past the end taper; bus operators need notice (WPS cl. 4.6.3).
 - Milling and breaking are noisy; residential streets join the modelled roads (OSM: Jalan Leban, Jalan Tambur), and WPS cl. 6.10.4 bars noisy night work in
   residential areas. The noisy activities need NEA's decision before the night plan is fixed; if they are moved to the
   day, the off-peak demand must first be counted, because this study has no off-peak data.
@@ -152,7 +161,9 @@ production rate.
 ## Reproduce
 
 ```
-python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt   # Python 3.11
+python -m venv .venv                           # Python 3.11
+source .venv/bin/activate                      # Windows: .venv\Scripts\activate
+python -m pip install -r requirements.txt
 python scripts/build_network.py                # OSM extract -> network/ (committed)
 python scripts/run_study.py all --workers 6    # calibration, paired runs, night sweep -> results/
 python scripts/analyse.py && python scripts/figures.py && python scripts/count_tests.py && python scripts/render_readme.py
@@ -164,10 +175,10 @@ CI does not need the network and runs the tests on the committed files only.
 
 ## Tests
 
-54 tests (TTM rule values and layout arithmetic, phase invariants such as one closed lane and open slip roads,
+63 tests (TTM rule values and layout arithmetic, phase invariants such as one closed lane and open slip roads,
 CPM against a hand-worked network, metric arithmetic, seed pairing, README and results regeneration, a SUMO smoke run).
 Mutation test of the suite (`tests/mutate.py`, single-substitution mutants that compile): first run
-24/28 killed; after strengthening the tests 28/28 killed.
+24/28 killed; after strengthening the tests and adding mutants for the queue measure 31/31 killed.
 
 ## Limitations
 
@@ -179,10 +190,18 @@ Mutation test of the suite (`tests/mutate.py`, single-substitution mutants that 
 - Signal timings are not public; the actuated plan adapts to the closures, which a fixed plan would not.
 - The three-cycle trigger of WPS cl. 6.11.2 was not evaluated; PM peak and day off-peak were not modelled (no data).
 - Speed limit, bus-lane hours and lane widths come from OSM or assumptions; see [docs/sources.md](docs/sources.md).
-- Only the representative stage of each phase was simulated (for example the fast-lane stage of the duct crossing).
+- The simulated speeds in the calibration table are a fit check on the two links used for fitting, not an independent
+  validation.
+- P1 and P2 end at the stop line, so the standard end taper in the layouts and the cone count would fall inside the
+  junction; a real plan needs a site-specific arrangement there. The model closes the lane up to the stop line only.
+- The waiver of WPS cl. 6.9.5 is planned for P3 and P4 only, because two approaches feed those closures. Cl. 6.9.4 names
+  traffic junctions as its example, and P1 and P2 end at the stop line, so LTA could ask for the waiver there too. The
+  request is planned to finish on shift 25 and P1 starts after shift 40, so the total length would not change.
+- Only the representative stage of each phase was simulated (for example the fast-lane stage of the duct crossing);
+  the mobile phase P5 was not simulated.
 
 ## Data and licences
 
-Code: MIT. Road data © OpenStreetMap contributors, ODbL; `network/` is a derived database under ODbL. DataMall-derived
+Code: MIT; data terms are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Road data © OpenStreetMap contributors, ODbL; `network/` is a derived database under ODbL. DataMall-derived
 values: Singapore Open Data Licence v1.0 (attribution in [docs/sources.md](docs/sources.md)). The LTA codes of
 practice are not redistributed.

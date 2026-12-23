@@ -104,6 +104,8 @@ def traffic(cfg):
         sw[pid]["first_breach_share"] = sw[pid][f"{min(bad):g}"]["share_over_trigger"] if bad else None
     out["night_sweep"] = sw
     out["night_max_delay_hi"] = max(out["night"][p]["car_delay_s"]["hi"] for p in SIM_PHASES)
+    unbreached = [p for p in SIM_PHASES if sw[p]["first_breach_fraction"] is None]
+    out["sweep_unbreached"] = {"phases": unbreached, "largest_run_m": max(r["max_tailback_m"] for r in sweep if r["phase"] in unbreached)}
     out["seeds"] = len(cfg["demand"]["seeds"])
     out["sweep_seeds"] = len(cfg["demand"]["sweep_seeds"])
     out["trigger_m"] = trig
@@ -127,7 +129,7 @@ def assumptions(cfg):
         "warmup_s": s["warmup_s"], "measure_min": s["measure_s"] / 60, "seeds": len(d["seeds"]),
         "sweep_seeds": len(d["sweep_seeds"]), "calibration_seeds": len(d["calibration_seeds"]),
         "lane_width_m": cfg["site"]["lane_width_m"], "speed_limit_kmh": cfg["site"]["speed_limit_kmh"],
-        "bus_dwell_s": cfg["bus_dwell_s"], "q_sb": cal["sb"]["calibrated_veh_h"], "q_nb": cal["nb"]["calibrated_veh_h"],
+        "bus_dwell_s": cfg["bus_dwell_s"], "queue_gap_m": s["queue_gap_m"], "q_sb": cal["sb"]["calibrated_veh_h"], "q_nb": cal["nb"]["calibrated_veh_h"],
         "q_wb": cal["q_wb_veh_h"], "target_sb": cal["targets_kmh"]["56019-53099"],
         "target_nb": cal["targets_kmh"]["53091-56011"],
         "sim_sb": val["baseline_am_mean_speed_kmh"]["56019-53099"],

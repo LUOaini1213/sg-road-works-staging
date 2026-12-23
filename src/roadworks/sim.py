@@ -162,7 +162,9 @@ def run_one(task):
     cmd = [sumo_bin("sumo"), "-n", str(Path(task["net_file"]).resolve()), "-r", "routes.rou.xml", "-a", "add.xml",
            "--seed", str(task["seed"]), "--step-length", str(sim["step_s"]), "--end", str(sim["end_cap_s"]),
            "--tripinfo-output", "trip.xml", "--tripinfo-output.write-unfinished", "true",
-           "--queue-output", "queue.xml", "--statistic-output", "stats.xml",
+           "--fcd-output", "fcd.xml", "--fcd-output.attributes", "lane,pos,speed,type",
+           "--stop-output", "stops.xml",
+           "--statistic-output", "stats.xml",
            "--no-step-log", "true", "--no-warnings", "true"]
     p = subprocess.run(cmd, cwd=run_dir, capture_output=True, text=True)
     if p.returncode != 0:
@@ -180,9 +182,10 @@ def run_one(task):
     for t, vid, mv, _ in deps:
         entry_of.setdefault(ENTRY[MOVES[mv][0]], []).append((vid, t))
     qpaths = {name: expand(net, edges) for name, edges in cfg["queue_paths"].items()}
-    tb, reached = metrics.tailbacks(run_dir / "queue.xml", qpaths, lane_map, lengths, trips, entry_of,
+    parked = metrics.parse_stops(run_dir / "stops.xml")
+    tb, reached = metrics.tailbacks(run_dir / "fcd.xml", parked, qpaths, lane_map, lengths, trips, entry_of,
                                     {e: net.getEdge(e).getLaneNumber() for e in ENTRY.values()},
-                                    sim["vehicle_space_m"], t0, t1)
+                                    sim["vehicle_space_m"], sim["queue_gap_m"], t0, t1)
     for name in tb:
         res[f"tailback_{name}"] = tb[name]
         res[f"boundary_{name}"] = reached[name]

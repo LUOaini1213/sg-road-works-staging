@@ -14,6 +14,7 @@
   "q_nb": 1314.2008415119217,
   "q_sb": 2820.742536750038,
   "q_wb": 788.5205049071529,
+  "queue_gap_m": 20,
   "resurfacing_rate": 450,
   "rules": {
     "advance_signs_per_approach": 3,
