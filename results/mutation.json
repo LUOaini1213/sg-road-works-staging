@@ -1,6 +1,6 @@
 {
-  "mutants": 28,
-  "killed": 28,
+  "mutants": 31,
+  "killed": 31,
   "survivors": [],
   "all": [
     {
@@ -103,6 +103,24 @@
       "file": "metrics.py",
       "from": "while total and queues[j] >= lengths[j] - tol",
       "to": "while total and queues[j] > 0",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "if rear - pos > max_gap:",
+      "to": "if False:",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "if speed < HALT_SPEED:",
+      "to": "if True:",
+      "killed": true
+    },
+    {
+      "file": "metrics.py",
+      "from": "and not any(a <= t < b for a, b in parked.get(v.get(\"id\"), []))",
+      "to": "",
       "killed": true
     },
     {

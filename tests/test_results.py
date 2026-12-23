@@ -1,6 +1,7 @@
 """Committed results must be reproducible from config + committed run tables, and the README must match them."""
 import importlib.util
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -12,6 +13,8 @@ from roadworks.network import ROOT, load_cfg
 
 RES = ROOT / "results"
 CFG = load_cfg()
+# drive:\\Users (also JSON-escaped), drive:/Users, /c/Users, /Users and /home, written so that this file does not match
+LOCAL_PATH = re.compile(r"(?:[A-Za-z]:[\\/]+|/[A-Za-z]/|(?<![\w.])/)U[s]ers[\\/]|(?<![\w.])/h[o]me/")
 
 
 def load_analyse():
@@ -52,6 +55,16 @@ def test_no_teleports_in_scenarios():
     assert all(t[w][p]["teleports"] == 0 for w in ("am", "night") for p in ("P1", "P2", "P3", "P4"))
 
 
+def test_worded_conclusions_match_the_runs():
+    """The README words these outcomes itself ("no run", "every run", "did not breach"), so pin them here."""
+    t = json.loads((RES / "traffic_summary.json").read_text())
+    assert all(t["night"][p]["share_over_trigger"] == 0 for p in ("P1", "P2", "P3", "P4"))
+    sw = t["night_sweep"]
+    assert sw["P1"]["first_breach_share"] == 1 and sw["P1"][f"{sw['P1']['highest_ok_fraction']:g}"]["share_over_trigger"] == 0
+    for p in ("P2", "P3", "P4"):
+        assert all(sw[p][f"{f:g}"]["share_over_trigger"] == 0 for f in CFG["demand"]["night_fraction_sweep"]), p
+
+
 def test_readme_is_rendered_from_results():
     tpl = (ROOT / "docs" / "README.template.md").read_text(encoding="utf-8")
     assert readme.render(tpl) == (ROOT / "README.md").read_text(encoding="utf-8")
@@ -86,9 +99,15 @@ def test_committed_files_have_no_absolute_paths():
     for p in ROOT.rglob("*"):
         if any(part in (".git", ".venv", "build", "__pycache__", ".pytest_cache") for part in p.parts):
             continue
-        if p.is_file() and p.suffix in (".py", ".md", ".yaml", ".yml", ".json", ".csv", ".xml", ".toml", ".txt"):
+        if p.is_file() and p.suffix != ".pyc":
             text = p.read_text(encoding="utf-8", errors="ignore")
-            drive = "C" + ":"
-            if any(m in text for m in (drive + "\\Users", drive + "/Users", "/" + "home/")):
+            if LOCAL_PATH.search(text):
                 bad.append(str(p.relative_to(ROOT)))
     assert bad == []
+
+
+def test_local_path_pattern_sees_every_spelling():
+    u = "Users"
+    for text in ("C:" + "\\" + u + "\\x", "C:" + "\\\\" + u + "\\\\x", "d:/" + u + "/x", "/c/" + u + "/x", "/" + "home/x"):
+        assert LOCAL_PATH.search(text), text
+    assert not LOCAL_PATH.search("https://example.org/users/x and results/home.json")

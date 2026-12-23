@@ -2,6 +2,26 @@
 import math
 import xml.etree.ElementTree as ET
 
+HALT_SPEED = 0.1                         # m/s, the speed below which SUMO counts a vehicle as waiting
+VEH_LENGTH = {"car": 5.0, "bus": 12.0}   # SUMO default lengths of the two vehicle classes used
+
+
+def lane_queue(vehs, length, max_gap):
+    """Queue (m) at the downstream end of one lane: from the lane end back to the rear of the last halted vehicle.
+
+    vehs: [(front_pos, vehicle_length, speed)]. The queue is followed upstream only while the free gap to the next
+    vehicle is at most `max_gap`, so a vehicle that stops alone in mid-block (a bus pulling into its bay) is not a
+    queue. Moving vehicles inside the string are passed over; only a halted one extends the queue.
+    """
+    rear, out = length, 0.0
+    for pos, veh_len, speed in sorted(vehs, reverse=True):
+        if rear - pos > max_gap:
+            break
+        rear = pos - veh_len
+        if speed < HALT_SPEED:
+            out = length - max(rear, 0.0)
+    return out
+
 
 def longest_chain(queues, lengths, tol=7.5):
     """Longest contiguous queue along a path ordered downstream -> upstream.
@@ -82,29 +102,48 @@ def parse_tripinfo(path, intended):
     return trips
 
 
-def tailbacks(queue_file, paths, lane_map, lengths, trips, intended_by_entry, entry_lanes, space_m, t0, t1):
-    """Maximum tailback (m) per queue path over [t0, t1), including the boundary backlog when the queue is full."""
+def parse_stops(path):
+    """{vehicle id: [(start, end), ...]} of the bay stops; SUMO keeps parked buses in the FCD output of the lane."""
+    out = {}
+    for _, el in ET.iterparse(path):
+        if el.tag == "stopinfo":
+            out.setdefault(el.get("id"), []).append((float(el.get("started")), float(el.get("ended"))))
+    return out
+
+
+def tailbacks(fcd_file, parked, paths, lane_map, lengths, trips, intended_by_entry, entry_lanes, space_m, max_gap,
+              t0, t1):
+    """Maximum tailback (m) per queue path over [t0, t1), including the boundary backlog when the queue is full.
+
+    Buses standing in a bay (`parked`) are off the lane and are left out.
+    """
     depart_actual = {t["id"]: t["depart"] for t in trips}
     best = {name: 0.0 for name in paths}
     reached = {name: False for name in paths}
-    for _, el in ET.iterparse(queue_file):
-        if el.tag != "data":
-            continue
-        t = float(el.get("timestep"))
-        if t0 <= t < t1:
-            q = {}
-            for ln in el.iter("lane"):
-                e = lane_map.get(ln.get("id"))
-                if e:
-                    q[e] = max(q.get(e, 0.0), float(ln.get("queueing_length")))
-            for name, edges in paths.items():
-                L, reach = longest_chain([q.get(e, 0.0) for e in edges], [lengths[e] for e in edges])
-                if reach:
-                    entry = edges[-1]
-                    waiting = sum(1 for vid, ti in intended_by_entry.get(entry, [])
-                                  if ti <= t and depart_actual.get(vid, math.inf) > t)
-                    L += backlog_m(waiting, entry_lanes[entry], space_m)
-                    reached[name] = True
-                best[name] = max(best[name], L)
-        el.clear()
+    with open(fcd_file, "rb") as f:   # closed on the early break, so that the run folder can be deleted
+        for _, el in ET.iterparse(f):
+            if el.tag != "timestep":
+                continue
+            t = float(el.get("time"))
+            if t >= t1:
+                break
+            if t >= t0:
+                by_lane, q = {}, {}
+                for v in el.iter("vehicle"):
+                    if v.get("lane") in lane_map and not any(a <= t < b for a, b in parked.get(v.get("id"), [])):
+                        by_lane.setdefault(v.get("lane"), []).append(
+                            (float(v.get("pos")), VEH_LENGTH[v.get("type")], float(v.get("speed"))))
+                for ln, vehs in by_lane.items():
+                    e = lane_map[ln]
+                    q[e] = max(q.get(e, 0.0), lane_queue(vehs, lengths[e], max_gap))
+                for name, edges in paths.items():
+                    L, reach = longest_chain([q.get(e, 0.0) for e in edges], [lengths[e] for e in edges])
+                    if reach:
+                        entry = edges[-1]
+                        waiting = sum(1 for vid, ti in intended_by_entry.get(entry, [])
+                                      if ti <= t and depart_actual.get(vid, math.inf) > t)
+                        L += backlog_m(waiting, entry_lanes[entry], space_m)
+                        reached[name] = True
+                    best[name] = max(best[name], L)
+            el.clear()
     return best, reached

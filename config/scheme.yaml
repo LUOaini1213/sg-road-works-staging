@@ -143,6 +143,7 @@ simulation:
   measure_s: 1800
   end_cap_s: 6000
   vehicle_space_m: 7.5         # SUMO default car length 5 m + minGap 2.5 m, used for the insertion backlog
+  queue_gap_m: 20              # a queue ends at the first larger gap; 16.7 m/s x 1 s headway + 2.5 m = 19 m is the following gap at 60 km/h
 
 schedule:
   unit: working shifts

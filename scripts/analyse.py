@@ -127,7 +127,7 @@ def assumptions(cfg):
         "warmup_s": s["warmup_s"], "measure_min": s["measure_s"] / 60, "seeds": len(d["seeds"]),
         "sweep_seeds": len(d["sweep_seeds"]), "calibration_seeds": len(d["calibration_seeds"]),
         "lane_width_m": cfg["site"]["lane_width_m"], "speed_limit_kmh": cfg["site"]["speed_limit_kmh"],
-        "bus_dwell_s": cfg["bus_dwell_s"], "q_sb": cal["sb"]["calibrated_veh_h"], "q_nb": cal["nb"]["calibrated_veh_h"],
+        "bus_dwell_s": cfg["bus_dwell_s"], "queue_gap_m": s["queue_gap_m"], "q_sb": cal["sb"]["calibrated_veh_h"], "q_nb": cal["nb"]["calibrated_veh_h"],
         "q_wb": cal["q_wb_veh_h"], "target_sb": cal["targets_kmh"]["56019-53099"],
         "target_nb": cal["targets_kmh"]["53091-56011"],
         "sim_sb": val["baseline_am_mean_speed_kmh"]["56019-53099"],

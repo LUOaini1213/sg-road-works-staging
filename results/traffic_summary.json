@@ -21,12 +21,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 1402.7918670689626,
-        "lo": 1333.525132931037,
-        "mean": 1368.1584999999998,
+        "hi": 1418.924047314805,
+        "lo": 1350.7599526851952,
+        "mean": 1384.842,
         "n": 20
       },
-      "max_tailback_m_mean": 2016.6230000000007,
+      "max_tailback_m_mean": 2012.0265000000006,
       "not_inserted": 0.0,
       "share_over_trigger": 1.0,
       "teleports": 0.0
@@ -52,12 +52,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 377.8940464167096,
-        "lo": 256.4349535832902,
-        "mean": 317.1644999999999,
+        "hi": 390.11783268012323,
+        "lo": 260.9241673198768,
+        "mean": 325.521,
         "n": 20
       },
-      "max_tailback_m_mean": 965.6290000000001,
+      "max_tailback_m_mean": 952.7055,
       "not_inserted": 0.0,
       "share_over_trigger": 1.0,
       "teleports": 0.0
@@ -83,12 +83,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 14.858475651549144,
-        "lo": -42.37347565154917,
-        "mean": -13.757500000000013,
+        "hi": 18.582522878154776,
+        "lo": -36.13252287815478,
+        "mean": -8.775,
         "n": 20
       },
-      "max_tailback_m_mean": 634.707,
+      "max_tailback_m_mean": 618.4095,
       "not_inserted": 0.0,
       "share_over_trigger": 1.0,
       "teleports": 0.0
@@ -114,12 +114,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 68.04243838445228,
-        "lo": 19.646561615547732,
-        "mean": 43.844500000000004,
+        "hi": 77.5078900912298,
+        "lo": 23.618109908770226,
+        "mean": 50.56300000000001,
         "n": 20
       },
-      "max_tailback_m_mean": 692.309,
+      "max_tailback_m_mean": 677.7475,
       "not_inserted": 0.0,
       "share_over_trigger": 1.0,
       "teleports": 0.0
@@ -128,7 +128,7 @@
       "bus_travel_time_s": 118.62294999999999,
       "car_delay_s": 98.97585000000001,
       "cars": 2462.6,
-      "max_tailback_m": 648.4645,
+      "max_tailback_m": 627.1845,
       "share_over_trigger": 1.0
     }
   },
@@ -154,12 +154,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 2.1968495846094607,
-        "lo": -2.3338495846094585,
-        "mean": -0.06849999999999881,
+        "hi": 15.608691554925201,
+        "lo": 10.301308445074802,
+        "mean": 12.955000000000002,
         "n": 20
       },
-      "max_tailback_m_mean": 107.36749999999998,
+      "max_tailback_m_mean": 40.544000000000004,
       "not_inserted": 0.0,
       "share_over_trigger": 0.0,
       "teleports": 0.0
@@ -185,12 +185,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 1.465807929905982,
-        "lo": -5.257807929905978,
-        "mean": -1.895999999999998,
+        "hi": 0.8590605472544689,
+        "lo": -2.687060547254469,
+        "mean": -0.914,
         "n": 20
       },
-      "max_tailback_m_mean": 105.53999999999999,
+      "max_tailback_m_mean": 26.674999999999994,
       "not_inserted": 0.0,
       "share_over_trigger": 0.0,
       "teleports": 0.0
@@ -216,12 +216,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": -0.46281707065257915,
-        "lo": -7.981182929347418,
-        "mean": -4.221999999999999,
+        "hi": 1.6935576435080988,
+        "lo": -1.6925576435080985,
+        "mean": 0.0005000000000002558,
         "n": 20
       },
-      "max_tailback_m_mean": 103.21399999999998,
+      "max_tailback_m_mean": 27.589499999999994,
       "not_inserted": 0.0,
       "share_over_trigger": 0.0,
       "teleports": 0.0
@@ -247,12 +247,12 @@
         "n": 20
       },
       "max_tailback_m": {
-        "hi": 57.0949966351383,
-        "lo": 50.63600336486169,
-        "mean": 53.8655,
+        "hi": 14.63767821721558,
+        "lo": 9.260321782784427,
+        "mean": 11.949000000000003,
         "n": 20
       },
-      "max_tailback_m_mean": 161.3015,
+      "max_tailback_m_mean": 39.538,
       "not_inserted": 0.0,
       "share_over_trigger": 0.0,
       "teleports": 0.0
@@ -261,7 +261,7 @@
       "bus_travel_time_s": 108.85954999999997,
       "car_delay_s": 14.084700000000002,
       "cars": 745.05,
-      "max_tailback_m": 107.43599999999999,
+      "max_tailback_m": 27.58899999999999,
       "share_over_trigger": 0.0
     }
   },
@@ -269,23 +269,23 @@
   "night_sweep": {
     "P1": {
       "0.2": {
-        "max_tailback_m": 105.61299999999999,
+        "max_tailback_m": 25.53,
         "share_over_trigger": 0.0
       },
       "0.3": {
-        "max_tailback_m": 107.25099999999998,
+        "max_tailback_m": 40.098000000000006,
         "share_over_trigger": 0.0
       },
       "0.45": {
-        "max_tailback_m": 107.65,
+        "max_tailback_m": 50.87499999999999,
         "share_over_trigger": 0.0
       },
       "0.6": {
-        "max_tailback_m": 109.117,
+        "max_tailback_m": 73.88300000000001,
         "share_over_trigger": 0.0
       },
       "0.8": {
-        "max_tailback_m": 346.485,
+        "max_tailback_m": 321.89700000000005,
         "share_over_trigger": 1.0
       },
       "first_breach_fraction": 0.8,
@@ -294,48 +294,48 @@
     },
     "P2": {
       "0.2": {
-        "max_tailback_m": 106.38899999999998,
+        "max_tailback_m": 23.733,
         "share_over_trigger": 0.0
       },
       "0.3": {
-        "max_tailback_m": 106.65199999999997,
+        "max_tailback_m": 26.137,
         "share_over_trigger": 0.0
       },
       "0.45": {
-        "max_tailback_m": 107.23999999999998,
+        "max_tailback_m": 35.492000000000004,
         "share_over_trigger": 0.0
       },
       "0.6": {
-        "max_tailback_m": 110.63399999999999,
+        "max_tailback_m": 43.974999999999994,
         "share_over_trigger": 0.0
       },
       "0.8": {
-        "max_tailback_m": 162.685,
-        "share_over_trigger": 0.1
+        "max_tailback_m": 135.58200000000002,
+        "share_over_trigger": 0.0
       },
-      "first_breach_fraction": 0.8,
-      "first_breach_share": 0.1,
-      "highest_ok_fraction": 0.6
+      "first_breach_fraction": null,
+      "first_breach_share": null,
+      "highest_ok_fraction": 0.8
     },
     "P3": {
       "0.2": {
-        "max_tailback_m": 105.84699999999998,
+        "max_tailback_m": 23.731,
         "share_over_trigger": 0.0
       },
       "0.3": {
-        "max_tailback_m": 104.94500000000001,
+        "max_tailback_m": 27.058000000000003,
         "share_over_trigger": 0.0
       },
       "0.45": {
-        "max_tailback_m": 97.972,
+        "max_tailback_m": 38.716,
         "share_over_trigger": 0.0
       },
       "0.6": {
-        "max_tailback_m": 104.40899999999999,
+        "max_tailback_m": 40.978,
         "share_over_trigger": 0.0
       },
       "0.8": {
-        "max_tailback_m": 111.51999999999998,
+        "max_tailback_m": 83.50200000000001,
         "share_over_trigger": 0.0
       },
       "first_breach_fraction": null,
@@ -344,23 +344,23 @@
     },
     "P4": {
       "0.2": {
-        "max_tailback_m": 159.85100000000003,
+        "max_tailback_m": 25.778999999999996,
         "share_over_trigger": 0.0
       },
       "0.3": {
-        "max_tailback_m": 162.75100000000003,
+        "max_tailback_m": 37.725,
         "share_over_trigger": 0.0
       },
       "0.45": {
-        "max_tailback_m": 161.304,
+        "max_tailback_m": 49.466,
         "share_over_trigger": 0.0
       },
       "0.6": {
-        "max_tailback_m": 161.311,
+        "max_tailback_m": 61.388999999999996,
         "share_over_trigger": 0.0
       },
       "0.8": {
-        "max_tailback_m": 161.84700000000004,
+        "max_tailback_m": 135.98600000000002,
         "share_over_trigger": 0.0
       },
       "first_breach_fraction": null,
@@ -369,23 +369,23 @@
     },
     "baseline": {
       "0.2": {
-        "max_tailback_m": 106.569,
+        "max_tailback_m": 23.727,
         "share_over_trigger": 0.0
       },
       "0.3": {
-        "max_tailback_m": 106.58399999999999,
+        "max_tailback_m": 25.937,
         "share_over_trigger": 0.0
       },
       "0.45": {
-        "max_tailback_m": 109.29499999999999,
+        "max_tailback_m": 36.654999999999994,
         "share_over_trigger": 0.0
       },
       "0.6": {
-        "max_tailback_m": 104.03799999999998,
+        "max_tailback_m": 40.949,
         "share_over_trigger": 0.0
       },
       "0.8": {
-        "max_tailback_m": 116.85999999999999,
+        "max_tailback_m": 77.88,
         "share_over_trigger": 0.0
       },
       "first_breach_fraction": null,
