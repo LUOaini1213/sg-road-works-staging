@@ -104,6 +104,8 @@ def traffic(cfg):
         sw[pid]["first_breach_share"] = sw[pid][f"{min(bad):g}"]["share_over_trigger"] if bad else None
     out["night_sweep"] = sw
     out["night_max_delay_hi"] = max(out["night"][p]["car_delay_s"]["hi"] for p in SIM_PHASES)
+    unbreached = [p for p in SIM_PHASES if sw[p]["first_breach_fraction"] is None]
+    out["sweep_unbreached"] = {"phases": unbreached, "largest_run_m": max(r["max_tailback_m"] for r in sweep if r["phase"] in unbreached)}
     out["seeds"] = len(cfg["demand"]["seeds"])
     out["sweep_seeds"] = len(cfg["demand"]["sweep_seeds"])
     out["trigger_m"] = trig

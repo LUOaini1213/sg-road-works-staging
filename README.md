@@ -14,7 +14,7 @@ resurfacing and utility-duct scheme at the Upper Thomson Road / Ang Mo Kio Avenu
 - Four one-lane night closures and a marking phase: 5 + 2 + 3 + 3 + 6 shifts on site, 59 working shifts with the approval lead times.
 - At 30% of the AM peak demand, the closures add at most 1.4 s per car (upper 95% bound) and no run reaches the
   200 m tailback at which the code requires the lane to be reopened.
-- The southbound fast-lane closure P1 has the least margin: every run breaches the 200 m trigger at 80% of AM demand, none at 60%.
+- The southbound fast-lane closure P1 has the least margin: every run breaches the 200 m trigger at 80% of AM demand, none at 60% (10 seeds each).
 - Main limits: the night demand is assumed, not counted; the AM demand is inferred from two speed-band links; signal
   timings are not the real ones; nothing was checked on site.
 
@@ -120,7 +120,7 @@ extended by the vehicles waiting at the model boundary. Buses standing in a bay 
 - The margin depends on the night demand. In the night sweep (10 seeds per point) the
   southbound fast-lane closure P1 stays under the trigger up to 60% of AM demand and
   breaches it at 80% (100% of runs); P2, P3 and P4 did not breach up to
-  80%. A night count before P1 is needed to check the assumed 30%.
+  80%, but the largest single run came to 178 m. A night count before P1 is needed to check the assumed 30%.
 - In the AM peak the junction is already over the trigger without works (100% of runs, mean
   maximum tailback 627 m), so it is a "demand at peak > capacity" case
   (TTC Summary of Design Considerations): no peak-hour occupation, and no long-term closure without temporary
@@ -194,7 +194,11 @@ Mutation test of the suite (`tests/mutate.py`, single-substitution mutants that 
   validation.
 - P1 and P2 end at the stop line, so the standard end taper in the layouts and the cone count would fall inside the
   junction; a real plan needs a site-specific arrangement there. The model closes the lane up to the stop line only.
-- Only the representative stage of each phase was simulated (for example the fast-lane stage of the duct crossing).
+- The waiver of WPS cl. 6.9.5 is planned for P3 and P4 only, because two approaches feed those closures. Cl. 6.9.4 names
+  traffic junctions as its example, and P1 and P2 end at the stop line, so LTA could ask for the waiver there too. The
+  request is planned to finish on shift 25 and P1 starts after shift 40, so the total length would not change.
+- Only the representative stage of each phase was simulated (for example the fast-lane stage of the duct crossing);
+  the mobile phase P5 was not simulated.
 
 ## Data and licences
 

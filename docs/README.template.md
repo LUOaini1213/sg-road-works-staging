@@ -14,7 +14,7 @@ resurfacing and utility-duct scheme at the Upper Thomson Road / Ang Mo Kio Avenu
 - Four one-lane night closures and a marking phase: {{schedule.json:activities.P1.dur}} + {{schedule.json:activities.P2.dur}} + {{schedule.json:activities.P3.dur}} + {{schedule.json:activities.P4.dur}} + {{schedule.json:activities.P5.dur}} shifts on site, {{schedule.json:length_shifts}} working shifts with the approval lead times.
 - At {{assumptions.json:night_fraction|pct}} of the AM peak demand, the closures add at most {{traffic_summary.json:night_max_delay_hi|.1f}} s per car (upper [[95%]] bound) and no run reaches the
   {{traffic_summary.json:trigger_m}} m tailback at which the code requires the lane to be reopened.
-- The southbound fast-lane closure [[P1]] has the least margin: every run breaches the {{traffic_summary.json:trigger_m}} m trigger at {{traffic_summary.json:night_sweep.P1.first_breach_fraction|pct}} of AM demand, none at {{traffic_summary.json:night_sweep.P1.highest_ok_fraction|pct}}.
+- The southbound fast-lane closure [[P1]] has the least margin: every run breaches the {{traffic_summary.json:trigger_m}} m trigger at {{traffic_summary.json:night_sweep.P1.first_breach_fraction|pct}} of AM demand, none at {{traffic_summary.json:night_sweep.P1.highest_ok_fraction|pct}} ({{traffic_summary.json:sweep_seeds}} seeds each).
 - Main limits: the night demand is assumed, not counted; the AM demand is inferred from two speed-band links; signal
   timings are not the real ones; nothing was checked on site.
 
@@ -120,7 +120,7 @@ extended by the vehicles waiting at the model boundary. Buses standing in a bay 
 - The margin depends on the night demand. In the night sweep ({{traffic_summary.json:sweep_seeds}} seeds per point) the
   southbound fast-lane closure [[P1]] stays under the trigger up to {{traffic_summary.json:night_sweep.P1.highest_ok_fraction|pct}} of AM demand and
   breaches it at {{traffic_summary.json:night_sweep.P1.first_breach_fraction|pct}} ({{traffic_summary.json:night_sweep.P1.first_breach_share|pct}} of runs); [[P2]], [[P3]] and [[P4]] did not breach up to
-  {{assumptions.json:night_fraction_sweep.4|pct}}. A night count before [[P1]] is needed to check the assumed {{assumptions.json:night_fraction|pct}}.
+  {{assumptions.json:night_fraction_sweep.4|pct}}, but the largest single run came to {{traffic_summary.json:sweep_unbreached.largest_run_m|.0f}} m. A night count before [[P1]] is needed to check the assumed {{assumptions.json:night_fraction|pct}}.
 - In the AM peak the junction is already over the trigger without works ({{traffic_summary.json:am.baseline.share_over_trigger|pct}} of runs, mean
   maximum tailback {{traffic_summary.json:am.baseline.max_tailback_m|.0f}} m), so it is a "demand at peak > capacity" case
   ([[TTC Summary of Design Considerations]]): no peak-hour occupation, and no long-term closure without temporary
@@ -194,7 +194,11 @@ Mutation test of the suite (`tests/mutate.py`, single-substitution mutants that 
   validation.
 - [[P1]] and [[P2]] end at the stop line, so the standard end taper in the layouts and the cone count would fall inside the
   junction; a real plan needs a site-specific arrangement there. The model closes the lane up to the stop line only.
-- Only the representative stage of each phase was simulated (for example the fast-lane stage of the duct crossing).
+- The waiver of [[WPS cl. 6.9.5]] is planned for [[P3]] and [[P4]] only, because two approaches feed those closures. [[Cl. 6.9.4]] names
+  traffic junctions as its example, and [[P1]] and [[P2]] end at the stop line, so LTA could ask for the waiver there too. The
+  request is planned to finish on shift {{schedule.json:activities.C.ef}} and [[P1]] starts after shift {{schedule.json:activities.P1.es}}, so the total length would not change.
+- Only the representative stage of each phase was simulated (for example the fast-lane stage of the duct crossing);
+  the mobile phase [[P5]] was not simulated.
 
 ## Data and licences
 

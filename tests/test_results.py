@@ -63,6 +63,9 @@ def test_worded_conclusions_match_the_runs():
     assert sw["P1"]["first_breach_share"] == 1 and sw["P1"][f"{sw['P1']['highest_ok_fraction']:g}"]["share_over_trigger"] == 0
     for p in ("P2", "P3", "P4"):
         assert all(sw[p][f"{f:g}"]["share_over_trigger"] == 0 for f in CFG["demand"]["night_fraction_sweep"]), p
+    assert t["sweep_unbreached"]["phases"] == ["P2", "P3", "P4"]
+    acts = json.loads((RES / "schedule.json").read_text())["activities"]
+    assert acts["C"]["ef"] <= acts["P1"]["es"]   # an earlier waiver for P1 would not lengthen the programme
 
 
 def test_readme_is_rendered_from_results():
